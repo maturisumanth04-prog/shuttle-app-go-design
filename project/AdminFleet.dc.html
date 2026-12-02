@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fleet and drivers</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em;background:#FFFFFF}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="display:flex;flex-wrap:wrap;min-height:1024px;background:#FFFFFF">
+  <aside style="width:248px;flex-shrink:0;background:#1A1716;padding:26px 16px;display:flex;flex-direction:column;gap:5px">
+    <svg viewBox="0 0 150 34" role="img" aria-label="EarlyGo" style="width:150px;height:auto;margin:4px 6px 10px"><text x="0" y="25" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="27" letter-spacing="-1.2"><tspan fill="#FFFFFF">Early</tspan><tspan fill="#FFFFFF">Go</tspan></text><circle cx="139" cy="9" r="3.4" fill="#9FB8D8"></circle></svg>
+    <span style="font-size:10.5px;letter-spacing:.14em;color:#8C94A1;font-weight:600;padding:8px 10px">VENDOR &amp; ADMIN</span>
+    <a href="AdminDashboard.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"></rect><rect x="13" y="3" width="8" height="5" rx="1.5"></rect><rect x="13" y="10" width="8" height="11" rx="1.5"></rect><rect x="3" y="13" width="8" height="8" rx="1.5"></rect></svg>Dashboard</a>
+    <a href="AdminOperations.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 16V6h14v10"></path><path d="M4 16h16v3H4z"></path></svg>Routes, trips &amp; seats</a>
+    <a href="AdminFleet.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;background:#243041;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 17v-4l2-5h12l2 5v4"></path><path d="M3 17h18v2H3z"></path></svg>Fleet &amp; drivers</a>
+    <a href="AdminPasses.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"></rect><path d="M9 6v12"></path></svg>Pass management</a>
+    <a href="AdminVendors.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect><path d="M9 20v-5h6v5M8 8h2M14 8h2M8 11h2M14 11h2"></path></svg>Vendors &amp; tenants</a>
+    <a href="AdminReports.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19V9M12 19V5M19 19v-7"></path></svg>Revenue &amp; reports</a>
+  </aside>
+  <main style="flex:999 1 580px;min-width:0;padding:26px 32px 32px;display:flex;flex-direction:column;gap:20px">
+    <div style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px;padding-bottom:18px;border-bottom:1px solid #D5E0EF">
+      <div style="flex-grow:1;min-width:240px">
+        <h1 style="margin:0;font-size:26px;font-weight:700;letter-spacing:-.022em;color:#1A1716">Fleet &amp; drivers</h1>
+        <p style="margin:7px 0 0;font-size:13.5px;color:#76726F">64 vehicles · 78 drivers · 4 awaiting verification</p>
+      </div>
+      <button type="button" style="font:inherit;height:46px;padding:0 18px;border-radius:12px;border:0;background:#E9F0F9;color:#1A1716;font-size:13.5px;font-weight:600;cursor:pointer">Register vehicle</button>
+      <button type="button" style="font:inherit;height:46px;padding:0 20px;border-radius:12px;border:0;background:#1C4E8C;color:#FFFFFF;font-size:13.5px;font-weight:600;cursor:pointer">Add driver</button>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:14px">
+      <div style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;min-height:116px;justify-content:center;display:flex;flex-direction:column;gap:7px"><span style="font-size:12px;color:#76726F">On road now</span><span style="font-size:24px;font-weight:700;color:#1A1716">58</span></div>
+      <div style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;min-height:116px;justify-content:center;display:flex;flex-direction:column;gap:7px"><span style="font-size:12px;color:#76726F">In maintenance</span><span style="font-size:24px;font-weight:700;color:#C77A14">6</span></div>
+      <div style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;min-height:116px;justify-content:center;display:flex;flex-direction:column;gap:7px"><span style="font-size:12px;color:#76726F">Drivers on duty</span><span style="font-size:24px;font-weight:700;color:#1A1716">61</span></div>
+      <div style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;min-height:116px;justify-content:center;display:flex;flex-direction:column;gap:7px"><span style="font-size:12px;color:#76726F">Documents expiring</span><span style="font-size:24px;font-weight:700;color:#C62828">4</span></div>
+    </div>
+
+    <div style="border:1px solid #D5E0EF;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+        <h2 style="margin:0;flex-grow:1;font-size:17px;font-weight:700;color:#1A1716">Vehicles</h2>
+        <span style="font-size:12.5px;font-weight:600;color:#FFFFFF;background:#1C4E8C;border-radius:999px;padding:9px 14px">All</span>
+        <span style="font-size:12.5px;font-weight:500;color:#76726F;border:1px solid #D5E0EF;border-radius:999px;padding:9px 14px">Running</span>
+        <span style="font-size:12.5px;font-weight:500;color:#76726F;border:1px solid #D5E0EF;border-radius:999px;padding:9px 14px">Maintenance</span>
+      </div>
+      <div style="overflow-x:auto">
+        <table style="width:100%;border-collapse:collapse;min-width:720px">
+          <thead><tr style="text-align:left"><th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">Vehicle</th><th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">Type</th><th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">Seats</th><th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">Assigned route</th><th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">Next service</th><th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px;text-align:right">Status</th></tr></thead>
+          <tbody>
+            <tr style="border-top:1px solid #E3EAF4"><td style="padding:14px 0;font-size:13px;font-weight:600;color:#1A1716">TS09 UB 4417</td><td style="padding:14px 0;font-size:13px;color:#4A4644">Tempo traveller</td><td style="padding:14px 0;font-size:13px;color:#4A4644">18</td><td style="padding:14px 0;font-size:13px;color:#4A4644">C-04 KPHB</td><td style="padding:14px 0;font-size:13px;color:#4A4644">12 Nov</td><td style="padding:14px 0;text-align:right"><span style="font-size:11.5px;font-weight:600;color:#157F3F;background:#E7F5EC;border-radius:999px;padding:5px 10px">Running</span></td></tr>
+            <tr style="border-top:1px solid #E3EAF4"><td style="padding:14px 0;font-size:13px;font-weight:600;color:#1A1716">TS09 UB 2290</td><td style="padding:14px 0;font-size:13px;color:#4A4644">Mini bus</td><td style="padding:14px 0;font-size:13px;color:#4A4644">28</td><td style="padding:14px 0;font-size:13px;color:#4A4644">R-18 Miyapur</td><td style="padding:14px 0;font-size:13px;color:#4A4644">28 Oct</td><td style="padding:14px 0;text-align:right"><span style="font-size:11.5px;font-weight:600;color:#157F3F;background:#E7F5EC;border-radius:999px;padding:5px 10px">Running</span></td></tr>
+            <tr style="border-top:1px solid #E3EAF4"><td style="padding:14px 0;font-size:13px;font-weight:600;color:#1A1716">TS09 UB 3315</td><td style="padding:14px 0;font-size:13px;color:#4A4644">Tempo traveller</td><td style="padding:14px 0;font-size:13px;color:#4A4644">18</td><td style="padding:14px 0;font-size:13px;color:#4A4644">Unassigned</td><td style="padding:14px 0;font-size:13px;color:#C77A14;font-weight:600">In workshop</td><td style="padding:14px 0;text-align:right"><span style="font-size:11.5px;font-weight:600;color:#C77A14;background:#FDF0E3;border-radius:999px;padding:5px 10px">Maintenance</span></td></tr>
+            <tr style="border-top:1px solid #E3EAF4"><td style="padding:14px 0;font-size:13px;font-weight:600;color:#1A1716">TS09 FA 2210</td><td style="padding:14px 0;font-size:13px;color:#4A4644">Sedan</td><td style="padding:14px 0;font-size:13px;color:#4A4644">4</td><td style="padding:14px 0;font-size:13px;color:#4A4644">Taxi pool</td><td style="padding:14px 0;font-size:13px;color:#4A4644">04 Dec</td><td style="padding:14px 0;text-align:right"><span style="font-size:11.5px;font-weight:600;color:#157F3F;background:#E7F5EC;border-radius:999px;padding:5px 10px">Running</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:16px">
+      <div style="flex:999 1 430px;min-width:0;border:1px solid #D5E0EF;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px">
+        <div style="display:flex;align-items:center"><h2 style="margin:0;flex-grow:1;font-size:17px;font-weight:700;color:#1A1716">Drivers</h2><a href="#all" style="font-size:13px;font-weight:600">All 78</a></div>
+        <div style="overflow-x:auto">
+          <table style="width:100%;border-collapse:collapse;min-width:560px">
+            <thead><tr style="text-align:left"><th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">Driver</th><th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">KYC</th><th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">Trips</th><th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">Punctuality</th><th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">Rating</th></tr></thead>
+            <tbody>
+              <tr style="border-top:1px solid #E3EAF4"><td style="padding:14px 0;font-size:13px;font-weight:600;color:#1A1716">Ramesh Babu</td><td style="padding:14px 0;text-align:right"><span style="font-size:11.5px;font-weight:600;color:#157F3F;background:#E7F5EC;border-radius:999px;padding:5px 10px">Verified</span></td><td style="padding:14px 0;font-size:13px;color:#4A4644">48</td><td style="padding:14px 0;font-size:13px;color:#4A4644">96%</td><td style="padding:14px 0;font-size:13px;color:#4A4644">4.8</td></tr>
+              <tr style="border-top:1px solid #E3EAF4"><td style="padding:14px 0;font-size:13px;font-weight:600;color:#1A1716">Satish M.</td><td style="padding:14px 0;text-align:right"><span style="font-size:11.5px;font-weight:600;color:#157F3F;background:#E7F5EC;border-radius:999px;padding:5px 10px">Verified</span></td><td style="padding:14px 0;font-size:13px;color:#4A4644">41</td><td style="padding:14px 0;font-size:13px;color:#C77A14;font-weight:600">84%</td><td style="padding:14px 0;font-size:13px;color:#4A4644">4.6</td></tr>
+              <tr style="border-top:1px solid #E3EAF4"><td style="padding:14px 0;font-size:13px;font-weight:600;color:#1A1716">Imran K.</td><td style="padding:14px 0;text-align:right"><span style="font-size:11.5px;font-weight:600;color:#C77A14;background:#FDF0E3;border-radius:999px;padding:5px 10px">Docs due</span></td><td style="padding:14px 0;font-size:13px;color:#4A4644">36</td><td style="padding:14px 0;font-size:13px;color:#4A4644">92%</td><td style="padding:14px 0;font-size:13px;color:#4A4644">4.7</td></tr>
+              <tr style="border-top:1px solid #E3EAF4"><td style="padding:14px 0;font-size:13px;font-weight:600;color:#1A1716">Naveen R.</td><td style="padding:14px 0;text-align:right"><span style="font-size:11.5px;font-weight:600;color:#2A5E8C;background:#E8F0F7;border-radius:999px;padding:5px 10px">In review</span></td><td style="padding:14px 0;font-size:13px;color:#4A4644">—</td><td style="padding:14px 0;font-size:13px;color:#4A4644">—</td><td style="padding:14px 0;font-size:13px;color:#4A4644">—</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div style="flex:1 1 300px;min-width:0;border:1px solid #D5E0EF;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:12px">
+        <h2 style="margin:0;font-size:17px;font-weight:700;color:#1A1716">Maintenance schedule</h2>
+        <div style="display:flex;align-items:center;gap:11px;border-bottom:1px solid #E3EAF4;padding-bottom:11px"><span style="width:34px;height:34px;border-radius:9px;background:#FDF0E3;display:flex;align-items:center;justify-content:center;color:#C77A14"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M14 6a4 4 0 1 0-4 4l8 8 2-2z"></path></svg></span><span style="flex-grow:1;display:flex;flex-direction:column;gap:2px"><span style="font-size:13px;font-weight:600;color:#1A1716">TS09 UB 3315</span><span style="font-size:11px;color:#76726F">Brake service · in workshop</span></span><span style="font-size:11.5px;color:#C77A14;font-weight:600">Today</span></div>
+        <div style="display:flex;align-items:center;gap:11px;border-bottom:1px solid #E3EAF4;padding-bottom:11px"><span style="width:34px;height:34px;border-radius:9px;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l3 2"></path></svg></span><span style="flex-grow:1;display:flex;flex-direction:column;gap:2px"><span style="font-size:13px;font-weight:600;color:#1A1716">TS09 UB 2290</span><span style="font-size:11px;color:#76726F">Periodic service</span></span><span style="font-size:11.5px;color:#76726F">28 Oct</span></div>
+        <div style="display:flex;align-items:center;gap:11px"><span style="width:34px;height:34px;border-radius:9px;background:#E8F0F7;display:flex;align-items:center;justify-content:center;color:#2A5E8C"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M9 8h6M9 12h6"></path></svg></span><span style="flex-grow:1;display:flex;flex-direction:column;gap:2px"><span style="font-size:13px;font-weight:600;color:#1A1716">Fitness certificates</span><span style="font-size:11px;color:#76726F">3 vehicles renew next month</span></span></div>
+      </div>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1024}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

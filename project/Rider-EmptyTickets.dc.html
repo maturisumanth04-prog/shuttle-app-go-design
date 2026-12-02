@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>No tickets</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.008em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <header style="padding:22px 20px 0;display:flex;align-items:center;gap:14px;flex-shrink:0">
+    <span style="font-size:20px;font-weight:600;color:#1A1716;letter-spacing:-.018em">My tickets</span>
+  </header>
+
+  <div style="flex-grow:1;overflow:hidden;padding:20px 20px 20px;display:flex;flex-direction:column">
+
+    <div style="display:flex;gap:8px;flex-shrink:0">
+      <span style="flex:1 1 0;min-height:44px;border-radius:999px;border:1px solid #1A1716;display:flex;align-items:center;justify-content:center;font-size:13.5px;font-weight:500;color:#1A1716">Coming up</span>
+      <span style="flex:1 1 0;min-height:44px;border-radius:999px;border:1px solid #ECE8E3;display:flex;align-items:center;justify-content:center;font-size:13.5px;font-weight:400;color:#6B6763">Finished</span>
+    </div>
+
+    <div style="flex-grow:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding-bottom:40px">
+
+      <svg width="148" height="104" viewBox="0 0 148 104" role="img" aria-label="An empty ticket">
+        <path d="M26 30h96a4 4 0 0 1 4 4v10a8 8 0 0 0 0 16v10a4 4 0 0 1-4 4H26a4 4 0 0 1-4-4V60a8 8 0 0 0 0-16V34a4 4 0 0 1 4-4z" fill="none" stroke="#ECE8E3" stroke-width="1.6"></path>
+        <path d="M74 36v6M74 48v6M74 60v6" stroke="#ECE8E3" stroke-width="1.6" stroke-linecap="round"></path>
+        <path d="M36 44h26M36 54h18" stroke="#ECE8E3" stroke-width="2.4" stroke-linecap="round"></path>
+        <rect x="88" y="42" width="26" height="22" rx="3" fill="none" stroke="#1C4E8C" stroke-width="1.6"></rect>
+        <path d="M93 48h3M100 48h3M107 48h2M93 55h6M103 55h6" stroke="#1C4E8C" stroke-width="1.6" stroke-linecap="round"></path>
+      </svg>
+
+      <div style="display:flex;flex-direction:column;align-items:center;gap:10px">
+        <h1 style="margin:0;font-size:20px;font-weight:600;color:#1A1716;letter-spacing:-.018em">Nothing booked</h1>
+        <p style="margin:0;max-width:272px;text-align:center;font-size:14.5px;font-weight:400;color:#6B6763;line-height:1.6">Tickets and passes you buy will sit here, ready to show the driver.</p>
+      </div>
+    </div>
+
+    <div style="flex-shrink:0;display:flex;flex-direction:column;gap:11px">
+      <a href="Rider-ShuttleRoutes.dc.html" style="display:flex;align-items:center;justify-content:center;height:54px;border-radius:14px;background:#1C4E8C;color:#FFFFFF;font-size:15.5px;font-weight:500">Book a seat</a>
+      <a href="Rider-PassPlans.dc.html" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:14px;border:1px solid #ECE8E3;color:#1A1716;font-size:15px;font-weight:500">Look at monthly passes</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

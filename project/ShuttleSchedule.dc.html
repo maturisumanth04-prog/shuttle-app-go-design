@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trip schedule</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <header style="background:#FFFFFF;color:#1A1716;padding:24px 20px 14px;display:flex;flex-direction:column;gap:14px">
+    <div style="display:flex;align-items:center;gap:12px">
+      <a href="ShuttleRoutes.dc.html" aria-label="Back" style="width:40px;height:40px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716;flex-shrink:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 6-6 6 6 6"></path></svg></a>
+      <div>
+        <h1 style="margin:0;font-size:20px;font-weight:700">Route R-12</h1>
+        <div style="font-size:12.5px;color:#76726F;margin-top:2px">Kukatpally → Gachibowli DLF</div>
+      </div>
+    </div>
+    <div style="display:flex;gap:8px">
+      <span style="flex-grow:1;text-align:center;font-size:12.5px;font-weight:700;color:#FFFFFF;background:#1A1716;border-radius:999px;padding:10px 0">One way</span>
+      <span style="flex-grow:1;text-align:center;font-size:12.5px;font-weight:700;color:#76726F;border:1px solid #D5E0EF;border-radius:999px;padding:10px 0">Round trip</span>
+      <span style="flex-grow:1;text-align:center;font-size:12.5px;font-weight:700;color:#76726F;border:1px solid #D5E0EF;border-radius:999px;padding:10px 0">Pass</span>
+    </div>
+  </header>
+
+  <div style="padding:16px 20px 8px;display:flex;gap:9px">
+    <span style="flex-grow:1;background:#1C4E8C;color:#FFFFFF;border-radius:12px;padding:10px 0;text-align:center"><span style="display:block;font-size:11px;font-weight:600;opacity:.85">Mon</span><span style="display:block;font-size:16px;font-weight:700">20</span></span>
+    <span style="flex-grow:1;background:#fff;border:1px solid #D5E0EF;color:#1A1716;border-radius:12px;padding:10px 0;text-align:center"><span style="display:block;font-size:11px;font-weight:600;color:#76726F">Tue</span><span style="display:block;font-size:16px;font-weight:700">21</span></span>
+    <span style="flex-grow:1;background:#fff;border:1px solid #D5E0EF;color:#1A1716;border-radius:12px;padding:10px 0;text-align:center"><span style="display:block;font-size:11px;font-weight:600;color:#76726F">Wed</span><span style="display:block;font-size:16px;font-weight:700">22</span></span>
+    <span style="flex-grow:1;background:#fff;border:1px solid #D5E0EF;color:#1A1716;border-radius:12px;padding:10px 0;text-align:center"><span style="display:block;font-size:11px;font-weight:600;color:#76726F">Thu</span><span style="display:block;font-size:16px;font-weight:700">23</span></span>
+    <span style="flex-grow:1;background:#fff;border:1px solid #D5E0EF;color:#1A1716;border-radius:12px;padding:10px 0;text-align:center"><span style="display:block;font-size:11px;font-weight:600;color:#76726F">Fri</span><span style="display:block;font-size:16px;font-weight:700">24</span></span>
+  </div>
+
+  <div style="flex-grow:1;padding:12px 20px 16px;display:flex;flex-direction:column;gap:11px;overflow:hidden">
+    <h2 style="margin:0;font-size:17px;font-weight:700;color:#1A1716">Departures</h2>
+
+    <a href="BoardingPoint.dc.html" style="background:#fff;border:1.5px solid #1C4E8C;border-radius:18px;padding:15px;display:flex;align-items:center;gap:14px;color:#1A1716">
+      <span style="display:flex;flex-direction:column;gap:2px;width:72px">
+        <span style="font-size:18px;font-weight:700">08:40</span>
+        <span style="font-size:11.5px;color:#76726F">reaches 09:28</span>
+      </span>
+      <span style="flex-grow:1;display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:13.5px;font-weight:700">TS09 UB 4417 · AC seater</span>
+        <span style="font-size:12.5px;color:#157F3F;font-weight:700">18 of 28 seats open</span>
+      </span>
+      <span style="font-size:16px;font-weight:700">₹ 85</span>
+    </a>
+
+    <a href="BoardingPoint.dc.html" style="background:#fff;border:1px solid #D5E0EF;border-radius:18px;padding:15px;display:flex;align-items:center;gap:14px;color:#1A1716">
+      <span style="display:flex;flex-direction:column;gap:2px;width:72px">
+        <span style="font-size:18px;font-weight:700">09:10</span>
+        <span style="font-size:11.5px;color:#76726F">reaches 09:58</span>
+      </span>
+      <span style="flex-grow:1;display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:13.5px;font-weight:700">TS09 UB 2290 · AC seater</span>
+        <span style="font-size:12.5px;color:#B4681A;font-weight:700">6 of 28 seats open</span>
+      </span>
+      <span style="font-size:16px;font-weight:700">₹ 85</span>
+    </a>
+
+    <a href="BoardingPoint.dc.html" style="background:#fff;border:1px solid #D5E0EF;border-radius:18px;padding:15px;display:flex;align-items:center;gap:14px;color:#1A1716">
+      <span style="display:flex;flex-direction:column;gap:2px;width:72px">
+        <span style="font-size:18px;font-weight:700">09:40</span>
+        <span style="font-size:11.5px;color:#76726F">reaches 10:30</span>
+      </span>
+      <span style="flex-grow:1;display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:13.5px;font-weight:700">TS09 UB 7781 · Non-AC</span>
+        <span style="font-size:12.5px;color:#157F3F;font-weight:700">22 of 32 seats open</span>
+      </span>
+      <span style="font-size:16px;font-weight:700">₹ 70</span>
+    </a>
+
+    <div style="background:#fff;border:1px solid #D5E0EF;border-radius:18px;padding:15px;display:flex;align-items:center;gap:14px;opacity:.6">
+      <span style="display:flex;flex-direction:column;gap:2px;width:72px">
+        <span style="font-size:18px;font-weight:700;color:#1A1716">10:10</span>
+        <span style="font-size:11.5px;color:#76726F">reaches 11:00</span>
+      </span>
+      <span style="flex-grow:1;display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:13px;font-weight:700;color:#76726F">Full, no seats left</span>
+        <span style="font-size:12px;color:#76726F">Try the 09:40, it has 22 free</span>
+      </span>
+    </div>
+
+    <div style="margin-top:auto;background:#F4F8FC;border-radius:18px;padding:14px 16px;display:flex;align-items:center;gap:12px">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>
+      <p style="margin:0;font-size:12.5px;color:#76726F;line-height:1.55">Book the same seat every weekday with a monthly pass on this route.</p>
+      <a href="Passes.dc.html" style="font-size:12.5px;font-weight:700;white-space:nowrap">View</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

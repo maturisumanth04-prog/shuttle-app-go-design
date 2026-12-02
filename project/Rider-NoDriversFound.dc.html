@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>No driver found</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.008em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column;padding:22px 20px 26px">
+
+  <header style="display:flex;align-items:center;gap:14px;min-height:40px;flex-shrink:0">
+    <a href="Rider-RideSearch.dc.html" aria-label="Back" style="width:40px;height:40px;border-radius:50%;border:1px solid #ECE8E3;display:flex;align-items:center;justify-content:center;color:#1A1716;flex-shrink:0"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m14 6-6 6 6 6"></path></svg></a>
+    <span style="font-size:16px;font-weight:500;color:#1A1716">Finding a taxi</span>
+  </header>
+
+  <div style="flex-grow:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px">
+
+    <svg width="134" height="104" viewBox="0 0 134 104" role="img" aria-label="No taxis nearby">
+      <circle cx="67" cy="52" r="42" fill="none" stroke="#ECE8E3" stroke-width="1.6" stroke-dasharray="5 7"></circle>
+      <circle cx="67" cy="52" r="26" fill="none" stroke="#ECE8E3" stroke-width="1.6" stroke-dasharray="5 7"></circle>
+      <circle cx="67" cy="52" r="5" fill="#1C4E8C"></circle>
+      <path d="M100 20 116 36M116 20 100 36" stroke="#A8600A" stroke-width="2.2" stroke-linecap="round"></path>
+    </svg>
+
+    <div style="display:flex;flex-direction:column;align-items:center;gap:10px">
+      <h1 style="margin:0;font-size:20px;font-weight:600;color:#1A1716;letter-spacing:-.018em">No taxi free near you</h1>
+      <p style="margin:0;max-width:290px;text-align:center;font-size:14.5px;font-weight:400;color:#6B6763;line-height:1.6">We looked for three minutes. It is peak hour in Kondapur, so every car nearby is busy.</p>
+    </div>
+
+    <div style="width:100%;border:1px solid #ECE8E3;border-radius:14px;padding:15px;display:flex;flex-direction:column;gap:13px">
+      <span style="font-size:12.5px;font-weight:500;color:#9A948E;letter-spacing:.06em">WHAT USUALLY WORKS</span>
+      <a href="Rider-RideVehicle.dc.html" style="display:flex;align-items:center;gap:12px;color:#1A1716">
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:3px">
+          <span style="font-size:14.5px;font-weight:500">Try an auto instead</span>
+          <span style="font-size:12.5px;font-weight:400;color:#6B6763">Four free within 400 metres · about ₹180</span>
+        </span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="1.8" aria-hidden="true"><path d="m10 6 6 6-6 6"></path></svg>
+      </a>
+      <a href="Rider-ShuttleSchedule.dc.html" style="display:flex;align-items:center;gap:12px;padding-top:13px;border-top:1px solid #ECE8E3;color:#1A1716">
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:3px">
+          <span style="font-size:14.5px;font-weight:500">A shuttle goes your way at 09:10</span>
+          <span style="font-size:12.5px;font-weight:400;color:#6B6763">Route R-12 · ₹85 · 6 seats left</span>
+        </span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="1.8" aria-hidden="true"><path d="m10 6 6 6-6 6"></path></svg>
+      </a>
+      <a href="Rider-RideSchedule.dc.html" style="display:flex;align-items:center;gap:12px;padding-top:13px;border-top:1px solid #ECE8E3;color:#1A1716">
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:3px">
+          <span style="font-size:14.5px;font-weight:500">Book one for later</span>
+          <span style="font-size:12.5px;font-weight:400;color:#6B6763">A driver is set aside fifteen minutes ahead</span>
+        </span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="1.8" aria-hidden="true"><path d="m10 6 6 6-6 6"></path></svg>
+      </a>
+    </div>
+  </div>
+
+  <div style="flex-shrink:0;display:flex;flex-direction:column;gap:11px">
+    <a href="Rider-RideFinding.dc.html" style="display:flex;align-items:center;justify-content:center;height:54px;border-radius:14px;background:#1C4E8C;color:#FFFFFF;font-size:15.5px;font-weight:500">Keep looking</a>
+    <p style="margin:0;text-align:center;font-size:12.5px;font-weight:400;color:#9A948E;line-height:1.6">Nothing is charged until a driver accepts.</p>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

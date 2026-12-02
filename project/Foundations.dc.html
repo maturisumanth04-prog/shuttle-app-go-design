@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EarlyGo foundations</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:1200px;height:844px;background:#FFFFFF;padding:40px 48px;display:flex;flex-direction:column;gap:22px">
+
+  <div style="display:flex;align-items:flex-end;justify-content:space-between;border-bottom:1px solid #D5E0EF;padding-bottom:16px">
+    <div style="display:flex;align-items:center;gap:18px">
+      <svg viewBox="0 0 150 34" role="img" aria-label="EarlyGo" style="width:150px;height:auto"><text x="0" y="25" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="27" letter-spacing="-1.2"><tspan fill="#1C4E8C">Early</tspan><tspan fill="#2A5FA0">Go</tspan></text><circle cx="139" cy="9" r="3.4" fill="#5E8FC6"></circle></svg>
+      <h1 style="margin:0;font-size:24px;font-weight:700;color:#1C4E8C">Foundations</h1>
+    </div>
+    <span style="font-size:12.5px;color:#76726F">Colour, type, controls and spacing shared by every EarlyGo surface</span>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:32px">
+
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <h2 style="margin:0;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:#76726F;font-weight:600">Colour</h2>
+      <div style="display:flex;height:64px;border-radius:12px;overflow:hidden;border:1px solid #D5E0EF">
+        <div style="flex:60 1 0;background:#FFFFFF;display:flex;flex-direction:column;justify-content:center;padding:0 14px">
+          <span style="font-size:13px;font-weight:700;color:#1A1716">60 white</span>
+          <span style="font-size:11.5px;color:#767270">#FFFFFF</span>
+        </div>
+        <div style="flex:30 1 0;background:#5E8FC6;display:flex;flex-direction:column;justify-content:center;padding:0 14px">
+          <span style="font-size:13px;font-weight:700;color:#2E2413">30 gold</span>
+          <span style="font-size:11.5px;color:#4A3C20">#5E8FC6</span>
+        </div>
+        <div style="flex:10 1 0;background:#1C4E8C;display:flex;flex-direction:column;justify-content:center;padding:0 11px">
+          <span style="font-size:13px;font-weight:700;color:#FFFFFF">10</span>
+          <span style="font-size:11.5px;color:#AFC9EA">#1C4E8C</span>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:9px">
+        <div style="border-radius:11px;overflow:hidden;border:1px solid #D5E0EF"><div style="height:40px;background:#EEF3FA"></div><div style="padding:7px 9px"><div style="font-size:11.5px;font-weight:600;color:#1A1716">Surface</div><div style="font-size:10.5px;color:#767270">#EEF3FA</div></div></div>
+        <div style="border-radius:11px;overflow:hidden;border:1px solid #D5E0EF"><div style="height:40px;background:#E9F0F9"></div><div style="padding:7px 9px"><div style="font-size:11.5px;font-weight:600;color:#1A1716">Control</div><div style="font-size:10.5px;color:#767270">#E9F0F9</div></div></div>
+        <div style="border-radius:11px;overflow:hidden;border:1px solid #D5E0EF"><div style="height:40px;background:#D5E0EF"></div><div style="padding:7px 9px"><div style="font-size:11.5px;font-weight:600;color:#1A1716">Line</div><div style="font-size:10.5px;color:#767270">#D5E0EF</div></div></div>
+        <div style="border-radius:11px;overflow:hidden;border:1px solid #D5E0EF"><div style="height:40px;background:#1A1716"></div><div style="padding:7px 9px"><div style="font-size:11.5px;font-weight:600;color:#1A1716">Ink</div><div style="font-size:10.5px;color:#767270">#1A1716</div></div></div>
+        <div style="border-radius:11px;overflow:hidden;border:1px solid #D5E0EF"><div style="height:40px;background:#157F3F"></div><div style="padding:7px 9px"><div style="font-size:11.5px;font-weight:600;color:#1A1716">On time</div><div style="font-size:10.5px;color:#767270">#157F3F</div></div></div>
+        <div style="border-radius:11px;overflow:hidden;border:1px solid #D5E0EF"><div style="height:40px;background:#C77A14"></div><div style="padding:7px 9px"><div style="font-size:11.5px;font-weight:600;color:#1A1716">Delayed</div><div style="font-size:10.5px;color:#767270">#C77A14</div></div></div>
+        <div style="border-radius:11px;overflow:hidden;border:1px solid #D5E0EF"><div style="height:40px;background:#2A5E8C"></div><div style="padding:7px 9px"><div style="font-size:11.5px;font-weight:600;color:#1A1716">Info</div><div style="font-size:10.5px;color:#767270">#2A5E8C</div></div></div>
+        <div style="border-radius:11px;overflow:hidden;border:1px solid #D5E0EF"><div style="height:40px;background:#C62828"></div><div style="padding:7px 9px"><div style="font-size:11.5px;font-weight:600;color:#1A1716">Stop</div><div style="font-size:10.5px;color:#767270">#C62828</div></div></div>
+      </div>
+      <p style="margin:0;font-size:12.5px;color:#767270;line-height:1.55">White grounds every screen. Gold carries the supporting weight: tinted surfaces, controls, hairlines, chart fills and the logo. Deep wine is rationed to the primary action, the active state and the one figure that matters. Status colours sit outside the ratio and differ in lightness as well as hue, so they read without colour alone.</p>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <h2 style="margin:0;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:#76726F;font-weight:600">Type — Inter</h2>
+      <div style="border:1px solid #D5E0EF;border-radius:18px;padding:18px 20px;display:flex;flex-direction:column;gap:12px">
+        <div style="display:flex;align-items:baseline;justify-content:space-between"><span style="font-size:30px;font-weight:700;color:#1A1716;line-height:1;letter-spacing:-.025em">Screen title</span><span style="font-size:11.5px;color:#76726F">700 · 22–31px</span></div>
+        <div style="display:flex;align-items:baseline;justify-content:space-between"><span style="font-size:18px;font-weight:700;color:#1A1716">Section heading</span><span style="font-size:11.5px;color:#76726F">700 · 17–18px</span></div>
+        <div style="display:flex;align-items:baseline;justify-content:space-between"><span style="font-size:14px;color:#1A1716">Body copy for list rows and detail</span><span style="font-size:11.5px;color:#76726F">400 · 13–14px</span></div>
+        <div style="display:flex;align-items:baseline;justify-content:space-between"><span style="font-size:11.5px;font-weight:600;color:#76726F">Caption and meta line</span><span style="font-size:11.5px;color:#76726F">500 · 11–12px</span></div>
+        <div style="display:flex;align-items:baseline;justify-content:space-between;border-top:1px solid #E3EAF4;padding-top:12px"><span style="font-family:Archivo,sans-serif;font-style:italic;font-weight:800;font-size:22px;color:#1C4E8C">EarlyGo wordmark</span><span style="font-size:11.5px;color:#76726F">Logo file only</span></div>
+      </div>
+      <p style="margin:0;font-size:12.5px;color:#76726F;line-height:1.55">Screen titles run large and tight at the top left, section headings sit at 17–18px in sentence case, and figures hold 600 weight so they keep their shape in dense rows.</p>
+    </div>
+  </div>
+
+  <div style="display:flex;flex-direction:column;gap:13px">
+    <h2 style="margin:0;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:#76726F;font-weight:600">Controls</h2>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <button type="button" style="font:inherit;font-weight:700;font-size:16.5px;color:#FFFFFF;background:#1C4E8C;border:0;border-radius:14px;padding:0 30px;height:58px;cursor:pointer">Primary action</button>
+      <button type="button" style="font:inherit;font-weight:600;font-size:15.5px;color:#1A1716;background:#E9F0F9;border:0;border-radius:12px;padding:0 24px;height:56px;cursor:pointer">Secondary</button>
+      <button type="button" style="font:inherit;font-weight:600;font-size:14.5px;color:#1A1716;background:#E9F0F9;border:0;border-radius:999px;padding:0 20px;height:46px;cursor:pointer">Pill chip</button>
+      <span style="width:44px;height:44px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"></path></svg></span>
+      <span style="font-size:11.5px;font-weight:600;color:#157F3F;background:#E7F5EC;border-radius:999px;padding:6px 11px">On time</span>
+      <span style="font-size:11.5px;font-weight:600;color:#C77A14;background:#FDF0E3;border-radius:999px;padding:6px 11px">Delayed</span>
+      <span style="font-size:11.5px;font-weight:600;color:#1C4E8C;background:#E9F0F9;border-radius:999px;padding:6px 11px">Morning shift</span>
+    </div>
+
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:stretch">
+      <div style="width:250px;display:flex;flex-direction:column;gap:7px">
+        <span style="font-size:12px;font-weight:600;color:#76726F">Selected · 2px wine</span>
+        <div style="border:2px solid #1C4E8C;border-radius:16px;padding:14px;display:flex;align-items:center;gap:12px">
+          <span style="flex-grow:1;font-size:15px;font-weight:600;color:#1A1716">Main gate</span>
+          <span style="width:24px;height:24px;border-radius:50%;background:#1C4E8C;display:flex;align-items:center;justify-content:center"><span style="width:8px;height:8px;border-radius:50%;background:#FFFFFF"></span></span>
+        </div>
+      </div>
+      <div style="width:250px;display:flex;flex-direction:column;gap:7px">
+        <span style="font-size:12px;font-weight:600;color:#76726F">Unselected · flat grey</span>
+        <div style="background:#E9F0F9;border-radius:16px;padding:14px;display:flex;align-items:center;gap:12px">
+          <span style="flex-grow:1;font-size:15px;font-weight:500;color:#1A1716">Tower B basement</span>
+          <span style="width:24px;height:24px;border-radius:50%;border:2px solid #A9C2E0;background:#FFFFFF"></span>
+        </div>
+      </div>
+      <div style="width:250px;display:flex;flex-direction:column;gap:7px">
+        <span style="font-size:12px;font-weight:600;color:#76726F">Field · 2px ink when active</span>
+        <div style="height:56px;border:2px solid #1A1716;border-radius:12px;display:flex;align-items:center;padding:0 14px;font-size:15px;font-weight:500;color:#1A1716">98490 22114</div>
+      </div>
+      <div style="flex-grow:1;min-width:250px;display:flex;flex-direction:column;gap:7px">
+        <span style="font-size:12px;font-weight:600;color:#76726F">Tab bar · floating pill</span>
+        <div style="display:flex;gap:2px;background:#FFFFFF;border-radius:999px;padding:5px;box-shadow:0 5px 22px rgba(26,23,22,.15),0 0 0 1px rgba(26,23,22,.05)">
+          <span style="flex-grow:1;min-height:46px;border-radius:999px;background:#EEF3FA;color:#1C4E8C;font-size:10.5px;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Home</span>
+          <span style="flex-grow:1;min-height:46px;color:#76726F;font-size:10.5px;font-weight:500;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"></rect><path d="M9 6v12"></path></svg>Passes</span>
+          <span style="flex-grow:1;min-height:46px;color:#76726F;font-size:10.5px;font-weight:500;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle><path d="M12 7.5V12l3 1.8"></path></svg>Trips</span>
+          <span style="flex-grow:1;min-height:46px;color:#76726F;font-size:10.5px;font-weight:500;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="3.2"></circle><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"></path></svg>Account</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top:auto;display:flex;gap:24px;align-items:center;border-top:1px solid #D5E0EF;padding-top:16px;flex-wrap:wrap">
+    <span style="font-size:12.5px;color:#76726F"><strong style="color:#1A1716">Radius</strong> &nbsp;pill chips · 12–14px controls · 16px option cards</span>
+    <span style="font-size:12.5px;color:#76726F"><strong style="color:#1A1716">Layout</strong> &nbsp;app 20px gutter · console 32px · 20px between blocks</span>
+    <span style="font-size:12.5px;color:#76726F"><strong style="color:#1A1716">Console</strong> &nbsp;248px rail · 16–20px cards · right aligned status</span>
+    <span style="font-size:12.5px;color:#76726F"><strong style="color:#1A1716">Icons</strong> &nbsp;stroke 1.8, 16–22px · grey circle controls</span>
+    <span style="font-size:12.5px;color:#76726F"><strong style="color:#1A1716">Selection</strong> &nbsp;2px wine border on, flat grey off</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

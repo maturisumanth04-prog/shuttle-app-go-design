@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Opening the app</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.008em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 28px">
+
+  <div style="display:flex;flex-direction:column;align-items:center;gap:26px">
+    <svg width="54" height="54" viewBox="0 0 48 48" role="img" aria-label="EarlyGo">
+      <rect x="7" y="13" width="34" height="21" rx="5" fill="none" stroke="#1C4E8C" stroke-width="2"></rect>
+      <path d="M7 24h34" stroke="#1C4E8C" stroke-width="2"></path>
+      <circle cx="15" cy="29" r="1.8" fill="#1C4E8C"></circle>
+      <circle cx="33" cy="29" r="1.8" fill="#1C4E8C"></circle>
+      <path d="M14 34v3M34 34v3" stroke="#1C4E8C" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+    <span style="font-size:22px;font-weight:600;color:#1A1716;letter-spacing:-.02em">EarlyGo</span>
+  </div>
+
+  <div style="position:absolute;bottom:92px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:18px;padding:0 28px">
+    <div style="width:132px;height:2px;border-radius:999px;background:#ECE8E3;overflow:hidden">
+      <span style="display:block;width:54px;height:2px;border-radius:999px;background:#1C4E8C"></span>
+    </div>
+    <span style="font-size:13px;font-weight:400;color:#9A948E">Getting your trips</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

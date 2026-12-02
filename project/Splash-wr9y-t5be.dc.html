@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>EarlyGo splash</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden">
+
+  <div style="position:absolute;top:-120px;right:-90px;width:300px;height:300px;border-radius:50%;background:#EEF3FA"></div>
+  <div style="position:absolute;bottom:-150px;left:-90px;width:330px;height:330px;border-radius:50%;background:#F4F8FC"></div>
+
+  <svg viewBox="0 0 150 34" role="img" aria-label="EarlyGo" style="position:relative;width:262px;height:auto"><text x="0" y="25" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="27" letter-spacing="-1.2"><tspan fill="#1C4E8C">Early</tspan><tspan fill="#2A5FA0">Go</tspan></text><circle cx="139" cy="9" r="3.4" fill="#5E8FC6"></circle></svg>
+
+  <div style="position:absolute;bottom:72px;display:flex;flex-direction:column;align-items:center;gap:18px;width:100%;padding:0 32px">
+    <div style="width:140px;height:4px;border-radius:999px;background:#D5E0EF;overflow:hidden">
+      <div style="width:62px;height:4px;border-radius:999px;background:#1C4E8C"></div>
+    </div>
+    <span style="font-size:12.5px;color:#76726F;letter-spacing:.06em">Shuttle · Corporate · Taxi</span>
+  </div>
+
+  <a href="RideWelcome.dc.html" aria-label="Continue to EarlyGo" style="position:absolute;inset:0"></a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rate your trip</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <header style="background:#FFFFFF;color:#1A1716;padding:24px 20px 14px;display:flex;align-items:center;gap:12px">
+    <a href="TripHistory.dc.html" aria-label="Back" style="width:40px;height:40px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716;flex-shrink:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 6-6 6 6 6"></path></svg></a>
+    <h1 style="margin:0;font-size:20px;font-weight:700">Rate your trip</h1>
+  </header>
+
+  <div style="flex-grow:1;padding:24px 20px;display:flex;flex-direction:column;gap:18px;overflow:hidden">
+
+    <div style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center">
+      <span style="width:72px;height:72px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="8" r="3.2"></circle><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"></path></svg></span>
+      <div>
+        <h2 style="margin:0;font-size:20px;font-weight:700;color:#1A1716">How was the ride with Ramesh?</h2>
+        <p style="margin:8px 0 0;font-size:13.5px;color:#76726F">DLF Gate 2 → Kukatpally · yesterday 18:20</p>
+      </div>
+      <div style="display:flex;gap:10px">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="#5E8FC6" stroke="#5E8FC6" stroke-width="1.4" role="img" aria-label="One star"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1.1 5.9L12 16.9l-5.3 2.8 1.1-5.9-4.3-4.1 5.9-.8z"></path></svg>
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="#5E8FC6" stroke="#5E8FC6" stroke-width="1.4" role="img" aria-label="Two stars"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1.1 5.9L12 16.9l-5.3 2.8 1.1-5.9-4.3-4.1 5.9-.8z"></path></svg>
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="#5E8FC6" stroke="#5E8FC6" stroke-width="1.4" role="img" aria-label="Three stars"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1.1 5.9L12 16.9l-5.3 2.8 1.1-5.9-4.3-4.1 5.9-.8z"></path></svg>
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="#5E8FC6" stroke="#5E8FC6" stroke-width="1.4" role="img" aria-label="Four stars"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1.1 5.9L12 16.9l-5.3 2.8 1.1-5.9-4.3-4.1 5.9-.8z"></path></svg>
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#DCCCD1" stroke-width="1.6" role="img" aria-label="Five stars"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1.1 5.9L12 16.9l-5.3 2.8 1.1-5.9-4.3-4.1 5.9-.8z"></path></svg>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:11px">
+      <h3 style="margin:0;font-size:17px;font-weight:700;color:#1A1716">What went well</h3>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <span style="font-size:13px;font-weight:700;color:#1C4E8C;background:#E9F0F9;border:1.5px solid #1C4E8C;border-radius:999px;padding:9px 14px">On time</span>
+        <span style="font-size:13px;font-weight:600;color:#1A1716;background:#F4F8FC;border-radius:999px;padding:9px 14px">Safe driving</span>
+        <span style="font-size:13px;font-weight:700;color:#1C4E8C;background:#E9F0F9;border:1.5px solid #1C4E8C;border-radius:999px;padding:9px 14px">Clean vehicle</span>
+        <span style="font-size:13px;font-weight:600;color:#1A1716;background:#F4F8FC;border-radius:999px;padding:9px 14px">Polite</span>
+        <span style="font-size:13px;font-weight:600;color:#1A1716;background:#F4F8FC;border-radius:999px;padding:9px 14px">Right stop</span>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:7px">
+      <label for="cmt" style="font-size:12.5px;font-weight:600;color:#76726F">Anything to add for the operator?</label>
+      <textarea id="cmt" rows="4" placeholder="Optional" style="font:inherit;font-size:14px;color:#1A1716;border:1.5px solid #D5E0EF;border-radius:12px;padding:12px 13px;resize:none;background:#FFFFFF"></textarea>
+    </div>
+
+    <div style="background:#F4F8FC;border-radius:18px;padding:14px 16px;display:flex;align-items:center;gap:12px">
+      <span style="width:38px;height:38px;border-radius:13px;background:#FFFFFF;display:flex;align-items:center;justify-content:center;color:#1C4E8C"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10z"></path></svg></span>
+      <span style="flex-grow:1;font-size:13.5px;font-weight:600;color:#1A1716">Add a tip for Ramesh</span>
+      <div style="display:flex;gap:7px">
+        <span style="font-size:12.5px;font-weight:700;color:#1A1716;background:#FFFFFF;border-radius:9px;padding:8px 11px">₹20</span>
+        <span style="font-size:12.5px;font-weight:700;color:#1A1716;background:#FFFFFF;border-radius:9px;padding:8px 11px">₹50</span>
+      </div>
+    </div>
+
+    <a href="TripHistory.dc.html" style="margin-top:auto;display:flex;align-items:center;justify-content:center;height:54px;border-radius:15px;background:#1C4E8C;color:#FFFFFF;font-size:15.5px;font-weight:700">Submit rating</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

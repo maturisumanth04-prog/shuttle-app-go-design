@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Requests from staff</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#A8600A;text-decoration:none}
+.nav{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:11px;font-size:13.5px;font-weight:500;color:#6B6763}
+.navOn{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:11px;font-size:13.5px;font-weight:600;color:#A8600A;background:#FBF1E3}
+.card{background:#FFFFFF;border:1px solid #ECE8E3;border-radius:16px;flex-shrink:0}
+.row{display:flex;align-items:center;gap:12px}
+.ok{height:40px;padding:0 18px;border-radius:11px;background:#1D6340;color:#FFFFFF;display:flex;align-items:center;font-size:13.5px;font-weight:600}
+.no{height:40px;padding:0 18px;border-radius:11px;background:#FFFFFF;border:1px solid #D9D3CC;color:#1A1716;display:flex;align-items:center;font-size:13.5px;font-weight:600}
+.pill{font-size:11.5px;font-weight:600;border-radius:999px;padding:5px 10px}
+</style>
+</helmet>
+<div style="width:1440px;height:1024px;background:#F1F4F9;display:flex">
+
+  <aside style="width:236px;flex-shrink:0;background:#FFFFFF;border-right:1px solid #ECE8E3;padding:22px 14px;display:flex;flex-direction:column;gap:5px">
+    <div style="display:flex;align-items:center;gap:11px;padding:4px 10px 20px">
+      <span style="width:34px;height:34px;border-radius:10px;background:#A8600A;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700">EG</span>
+      <span style="display:flex;flex-direction:column;gap:2px">
+        <span style="font-size:14px;font-weight:600;color:#1A1716">Cyient</span>
+        <span style="font-size:11.5px;font-weight:400;color:#6B6763">Transport desk</span>
+      </span>
+    </div>
+    <a href="PortalDashboard.dc.html" class="nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"></rect><rect x="13.5" y="3.5" width="7" height="7" rx="2"></rect><rect x="3.5" y="13.5" width="7" height="7" rx="2"></rect><rect x="13.5" y="13.5" width="7" height="7" rx="2"></rect></svg>Overview</a>
+    <a href="HrTransport.dc.html" class="nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="8" r="3.2"></circle><path d="M3 19c.7-3.1 3-4.8 6-4.8s5.3 1.7 6 4.8"></path><path d="M16.5 5.6a3.2 3.2 0 0 1 0 5M18.5 14.4c1.5.7 2.5 2.2 2.9 4.6"></path></svg>Who travels</a>
+    <span class="navOn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.5 3.5h7L19 9v11.5H6.5z"></path><path d="M13.5 3.5V9H19"></path></svg>Requests<span style="margin-left:auto;font-size:11px;font-weight:600;color:#1C4E8C;background:#E9F1FA;border-radius:999px;padding:3px 8px">6</span></span>
+    <a href="PortalRoutes.dc.html" class="nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"></path><path d="M9 4v14M15 6v14"></path></svg>Routes</a>
+    <a href="PortalShifts.dc.html" class="nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.2V12l3.2 2"></path></svg>Shifts</a>
+    <a href="PortalReports.dc.html" class="nav"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 20V12M12 20V5M19 20v-5"></path></svg>Reports</a>
+  </aside>
+
+  <main style="flex-grow:1;min-width:0;display:flex;flex-direction:column;overflow:hidden">
+
+    <header style="flex-shrink:0;background:#FFFFFF;border-bottom:1px solid #ECE8E3;padding:20px 32px;display:flex;align-items:center;gap:16px">
+      <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:3px">
+        <span style="font-size:18px;font-weight:600;color:#1A1716;letter-spacing:-.016em">Requests from staff</span>
+        <span style="font-size:12.5px;font-weight:400;color:#6B6763">Staff cannot change their own cab. They ask here, and you decide.</span>
+      </span>
+      <span class="no">Decline all</span>
+    </header>
+
+    <div style="flex-grow:1;min-height:0;padding:26px 32px;display:flex;flex-direction:column;gap:16px">
+
+      <div style="display:flex;gap:10px;flex-shrink:0">
+        <span style="min-height:36px;padding:0 14px;border-radius:999px;background:#A8600A;color:#FFFFFF;display:flex;align-items:center;font-size:12.5px;font-weight:600">Waiting · 6</span>
+        <span style="min-height:36px;padding:0 14px;border-radius:999px;border:1px solid #D9D3CC;display:flex;align-items:center;font-size:12.5px;font-weight:500;color:#1A1716">Said yes · 41</span>
+        <span style="min-height:36px;padding:0 14px;border-radius:999px;border:1px solid #D9D3CC;display:flex;align-items:center;font-size:12.5px;font-weight:500;color:#1A1716">Said no · 7</span>
+      </div>
+
+      <div class="card" style="padding:20px;display:flex;align-items:center;gap:18px">
+        <span style="width:44px;height:44px;border-radius:12px;background:#E9F1FA;color:#1C4E8C;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.2V12l3.2 2"></path></svg>
+        </span>
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:5px">
+          <span class="row" style="gap:10px">
+            <span style="font-size:15px;font-weight:600;color:#1A1716">Prudhvi Reddy wants a late drop tonight</span>
+            <span class="pill" style="color:#1C4E8C;background:#E9F1FA">Needs you today</span>
+          </span>
+          <span style="font-size:13px;font-weight:400;color:#6B6763">Engineering · CYT-48219 · usually leaves at 18:15</span>
+          <span style="font-size:13px;font-weight:400;color:#1A1716;padding-top:4px">Asked for <b style="font-weight:600">21:30</b> instead. Reason: production release tonight.</span>
+        </span>
+        <span style="flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:9px">
+          <span style="font-size:12px;font-weight:400;color:#9A948E">Asked at 09:39</span>
+          <span style="display:flex;gap:10px">
+            <span class="no">No</span>
+            <a href="HrRequests.dc.html" class="ok">Yes, with a guard</a>
+          </span>
+        </span>
+      </div>
+
+      <div class="card" style="padding:20px;display:flex;align-items:center;gap:18px">
+        <span style="width:44px;height:44px;border-radius:12px;background:#E8F0F7;color:#2A5E8C;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"></path><circle cx="12" cy="10" r="2.6"></circle></svg>
+        </span>
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:5px">
+          <span style="font-size:15px;font-weight:600;color:#1A1716">Lakshmi Prasad wants a different stop</span>
+          <span style="font-size:13px;font-weight:400;color:#6B6763">Engineering · CYT-48904 · on R-12</span>
+          <span style="font-size:13px;font-weight:400;color:#1A1716;padding-top:4px">Botanical Garden to <b style="font-weight:600">Kondapur Circle</b>. Reason: moved house.</span>
+        </span>
+        <span style="flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:9px">
+          <span style="font-size:12px;font-weight:400;color:#9A948E">Asked yesterday</span>
+          <span style="display:flex;gap:10px">
+            <span class="no">No</span>
+            <a href="HrAllot.dc.html" class="ok">Yes, move her</a>
+          </span>
+        </span>
+      </div>
+
+      <div class="card" style="padding:20px;display:flex;align-items:center;gap:18px">
+        <span style="width:44px;height:44px;border-radius:12px;background:#FBF1E3;color:#A8600A;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3.5v3M16 3.5v3"></path></svg>
+        </span>
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:5px">
+          <span style="font-size:15px;font-weight:600;color:#1A1716">Venkat Rao wants Fridays added</span>
+          <span style="font-size:13px;font-weight:400;color:#6B6763">Engineering · CYT-47220 · on R-07, Monday to Thursday</span>
+          <span style="font-size:13px;font-weight:400;color:#1A1716;padding-top:4px">Reason: no longer works from home on Fridays.</span>
+        </span>
+        <span style="flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:9px">
+          <span style="font-size:12px;font-weight:400;color:#9A948E">Asked 2 days ago</span>
+          <span style="display:flex;gap:10px">
+            <span class="no">No</span>
+            <a href="HrAllot.dc.html" class="ok">Yes, add Friday</a>
+          </span>
+        </span>
+      </div>
+
+      <div class="card" style="padding:20px;display:flex;align-items:center;gap:18px">
+        <span style="width:44px;height:44px;border-radius:12px;background:#F1F4F9;color:#6B6763;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M16 8l-8 8M8 8l8 8"></path></svg>
+        </span>
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:5px">
+          <span style="font-size:15px;font-weight:600;color:#1A1716">Imran Qureshi will not travel on Thursday</span>
+          <span style="font-size:13px;font-weight:400;color:#6B6763">Engineering · CYT-49117 · on R-12</span>
+          <span style="font-size:13px;font-weight:400;color:#6B6763;padding-top:4px">Told you, nothing to decide. His seat goes back to the pool.</span>
+        </span>
+        <span style="flex-shrink:0;font-size:12px;font-weight:400;color:#9A948E">Noted at 08:04</span>
+      </div>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1024}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

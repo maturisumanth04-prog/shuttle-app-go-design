@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chat with us</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.008em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <header style="padding:22px 20px 16px;display:flex;align-items:center;gap:14px;border-bottom:1px solid #ECE8E3;flex-shrink:0">
+    <a href="HelpSupport.dc.html" aria-label="Back" style="width:40px;height:40px;border-radius:50%;border:1px solid #ECE8E3;display:flex;align-items:center;justify-content:center;color:#1A1716;flex-shrink:0"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m14 6-6 6 6 6"></path></svg></a>
+    <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:3px">
+      <span style="font-size:16px;font-weight:500;color:#1A1716">Meera from EarlyGo</span>
+      <span style="display:flex;align-items:center;gap:7px;font-size:12.5px;font-weight:400;color:#6B6763"><span style="width:7px;height:7px;border-radius:50%;background:#1D6340"></span>Replies in about two minutes</span>
+    </span>
+  </header>
+
+  <div style="flex-grow:1;overflow:hidden;padding:18px 20px;display:flex;flex-direction:column;gap:14px">
+
+    <div style="text-align:center;flex-shrink:0">
+      <span style="font-size:12px;font-weight:400;color:#9A948E">Today, 09:14</span>
+    </div>
+
+    <div style="border:1px solid #ECE8E3;border-radius:14px;padding:13px;display:flex;align-items:center;gap:12px;flex-shrink:0">
+      <span style="width:38px;height:38px;border-radius:10px;border:1px solid #ECE8E3;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:500;color:#1C4E8C;flex-shrink:0">R-12</span>
+      <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:3px">
+        <span style="font-size:13.5px;font-weight:500;color:#1A1716">About today 08:40, seat A2</span>
+        <span style="font-size:12px;font-weight:400;color:#6B6763">₹68 · ticket EG-7741-A2</span>
+      </span>
+    </div>
+
+    <div style="align-self:flex-end;max-width:278px;background:#1C4E8C;border-radius:16px 16px 4px 16px;padding:12px 14px;flex-shrink:0">
+      <span style="font-size:14.5px;font-weight:400;color:#FFFFFF;line-height:1.55">The shuttle left before the time and I missed it. I was at the stop at 8:38.</span>
+    </div>
+    <div style="align-self:flex-end;flex-shrink:0;padding-right:4px">
+      <span style="font-size:11.5px;font-weight:400;color:#9A948E">09:14 · Read</span>
+    </div>
+
+    <div style="align-self:flex-start;max-width:278px;border:1px solid #ECE8E3;border-radius:16px 16px 16px 4px;padding:12px 14px;flex-shrink:0">
+      <span style="font-size:14.5px;font-weight:400;color:#1A1716;line-height:1.55">Sorry about that, Prudhvi. I can see the vehicle crossed your stop at 08:36, two minutes early. That is our mistake.</span>
+    </div>
+
+    <div style="align-self:flex-start;max-width:278px;border:1px solid #ECE8E3;border-radius:16px;padding:12px 14px;flex-shrink:0;display:flex;flex-direction:column;gap:10px">
+      <span style="font-size:14.5px;font-weight:400;color:#1A1716;line-height:1.55">I have put ₹68 back in your wallet. Would a seat on the 09:10 help?</span>
+      <div style="display:flex;gap:8px">
+        <a href="ShuttleSchedule.dc.html" style="min-height:40px;padding:0 14px;border:1px solid #D9D3CC;border-radius:999px;display:flex;align-items:center;font-size:13px;font-weight:500;color:#1A1716">Yes, book it</a>
+        <a href="SupportChat.dc.html" style="min-height:40px;padding:0 14px;border:1px solid #D9D3CC;border-radius:999px;display:flex;align-items:center;font-size:13px;font-weight:500;color:#1A1716">No thanks</a>
+      </div>
+    </div>
+  </div>
+
+  <div style="padding:14px 20px 20px;border-top:1px solid #ECE8E3;display:flex;align-items:center;gap:10px;flex-shrink:0">
+    <label for="msg" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)">Your message</label>
+    <input id="msg" type="text" placeholder="Type your message" style="font:inherit;flex-grow:1;min-width:0;height:48px;border:1px solid #ECE8E3;border-radius:999px;padding:0 16px;font-size:14.5px;font-weight:400;color:#1A1716;background:#FFFFFF">
+    <a href="SupportChat.dc.html" aria-label="Send" style="width:48px;height:48px;border-radius:50%;background:#1C4E8C;display:flex;align-items:center;justify-content:center;color:#FFFFFF;flex-shrink:0"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

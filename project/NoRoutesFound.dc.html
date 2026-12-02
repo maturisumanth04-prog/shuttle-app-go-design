@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>No shuttle on this route</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <header style="padding:22px 20px 0;display:flex;align-items:center;gap:14px;flex-shrink:0">
+    <a href="ShuttleRoutes.dc.html" aria-label="Back" style="width:40px;height:40px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716;flex-shrink:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m14 6-6 6 6 6"></path></svg></a>
+    <span style="font-size:17px;font-weight:600;color:#1A1716">Find a shuttle</span>
+  </header>
+
+  <div style="flex-grow:1;overflow:hidden;padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px">
+
+    <div style="background:#EEF3FA;border-radius:18px;padding:6px 8px;display:flex;flex-direction:column;flex-shrink:0">
+      <button type="button" style="font:inherit;width:100%;display:flex;align-items:center;gap:11px;background:transparent;border:0;padding:11px 8px;cursor:pointer;text-align:left">
+        <span style="width:11px;height:11px;border-radius:50%;background:#2E7D52;flex-shrink:0"></span>
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+          <span style="font-size:11.5px;color:#76726F">Get on at</span>
+          <span style="font-size:15px;font-weight:600;color:#1A1716">Shamshabad</span>
+        </span>
+        <span style="flex-shrink:0;font-size:13px;font-weight:600;color:#1C4E8C">Change</span>
+      </button>
+      <div style="height:1px;background:#EFE2CA;margin:0 8px 0 27px"></div>
+      <button type="button" style="font:inherit;width:100%;display:flex;align-items:center;gap:11px;background:transparent;border:0;padding:11px 8px;cursor:pointer;text-align:left">
+        <span style="width:11px;height:11px;border-radius:50%;background:#1C4E8C;flex-shrink:0"></span>
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+          <span style="font-size:11.5px;color:#76726F">Get off at</span>
+          <span style="font-size:15px;font-weight:600;color:#1A1716">Uppal Metro</span>
+        </span>
+        <span style="flex-shrink:0;font-size:13px;font-weight:600;color:#1C4E8C">Change</span>
+      </button>
+    </div>
+
+    <div style="display:flex;align-items:center;justify-content:center;padding:14px 0 4px;flex-shrink:0">
+      <svg width="190" height="130" viewBox="0 0 220 150" role="img" aria-label="An empty bus stop with no shuttle at it">
+        <ellipse cx="110" cy="132" rx="86" ry="11" fill="#EEF3FA"></ellipse>
+        <rect x="30" y="38" width="24" height="18" rx="3" fill="#FFFFFF" stroke="#CBD9EC" stroke-width="2"></rect>
+        <rect x="35" y="44" width="14" height="7" rx="2" fill="#CBD9EC"></rect>
+        <rect x="40" y="56" width="4" height="62" fill="#CBD9EC"></rect>
+        <rect x="66" y="50" width="112" height="9" rx="4" fill="#F0E2C6"></rect>
+        <rect x="70" y="59" width="5" height="59" fill="#CBD9EC"></rect>
+        <rect x="169" y="59" width="5" height="59" fill="#CBD9EC"></rect>
+        <rect x="84" y="92" width="76" height="7" rx="3" fill="#F0E2C6"></rect>
+        <rect x="88" y="99" width="5" height="19" fill="#CBD9EC"></rect>
+        <rect x="151" y="99" width="5" height="19" fill="#CBD9EC"></rect>
+        <path d="M14 118h192" stroke="#CBD9EC" stroke-width="3" stroke-linecap="round"></path>
+        <circle cx="122" cy="74" r="21" fill="#FFFFFF" stroke="#A9C2E0" stroke-width="2.5"></circle>
+        <path d="M113 74h18" stroke="#A9C2E0" stroke-width="3" stroke-linecap="round"></path>
+      </svg>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:7px;flex-shrink:0">
+      <h1 style="margin:0;text-align:center;font-size:22px;font-weight:700;color:#1A1716;letter-spacing:-.024em;line-height:1.25">No shuttle runs this<br>way yet</h1>
+      <p style="margin:0;text-align:center;font-size:14.5px;color:#76726F;line-height:1.55">We have no route between these two stops. Here is what you can do instead.</p>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:9px;flex-shrink:0">
+      <a href="ShuttleSchedule.dc.html" style="display:flex;align-items:center;gap:12px;background:#EEF3FA;border-radius:15px;padding:13px;color:#1A1716">
+        <span style="width:40px;height:40px;border-radius:11px;background:#FFFFFF;border:1px solid #EFE2CA;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:11.5px;font-weight:700;color:#1C4E8C">R-22</span>
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+          <span style="font-size:14.5px;font-weight:600">Nearest route, a 10 min auto away</span>
+          <span style="font-size:12px;color:#76726F">LB Nagar → Uppal Metro · from ₹45</span>
+        </span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="2.2" aria-hidden="true"><path d="m10 6 6 6-6 6"></path></svg>
+      </a>
+      <a href="RideSearch.dc.html" style="display:flex;align-items:center;gap:12px;background:#EEF3FA;border-radius:15px;padding:13px;color:#1A1716">
+        <span style="width:40px;height:40px;border-radius:11px;background:#FFFFFF;border:1px solid #EFE2CA;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="1.8" aria-hidden="true"><path d="M4 17v-4l2-5h12l2 5v4"></path><path d="M3 17h18v2H3z"></path><path d="M9.5 8V5.5h5V8"></path></svg></span>
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+          <span style="font-size:14.5px;font-weight:600">Take a taxi instead</span>
+          <span style="font-size:12px;color:#76726F">About ₹420, 35 minutes</span>
+        </span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="2.2" aria-hidden="true"><path d="m10 6 6 6-6 6"></path></svg>
+      </a>
+    </div>
+
+    <div style="margin-top:auto;display:flex;flex-direction:column;gap:10px;flex-shrink:0">
+      <a href="ShuttleRoutes.dc.html" style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:15px;background:#1C4E8C;color:#FFFFFF;font-size:16px;font-weight:600">Tell me if a route starts here</a>
+      <p style="margin:0;text-align:center;font-size:12px;color:#8C8784;line-height:1.5">We add routes where enough people ask for them.</p>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

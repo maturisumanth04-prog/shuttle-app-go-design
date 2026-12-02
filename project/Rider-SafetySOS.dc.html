@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Safety and SOS</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <header style="background:#FFFFFF;color:#1A1716;padding:24px 20px 14px;display:flex;align-items:center;gap:12px">
+    <a href="Rider-LiveTracking.dc.html" aria-label="Back" style="width:40px;height:40px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716;flex-shrink:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+    <h1 style="margin:0;font-size:20px;font-weight:700">Safety</h1>
+  </header>
+
+  <div style="flex-grow:1;padding:22px 20px;display:flex;flex-direction:column;gap:16px;overflow:hidden">
+
+    <div style="background:#1C4E8C;border-radius:18px;padding:22px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center">
+      <button type="button" style="font:inherit;width:124px;height:124px;border-radius:50%;background:#FFFFFF;border:6px solid #5E8FC6;color:#1C4E8C;font-size:26px;font-weight:800;letter-spacing:.04em;cursor:pointer">SOS</button>
+      <div style="display:flex;flex-direction:column;gap:5px">
+        <span style="font-size:15px;font-weight:700;color:#FFFFFF">Press and hold for three seconds</span>
+        <span style="font-size:12.5px;color:#AFC9EA;line-height:1.5">Alerts the control room, your emergency contact and the vendor admin with your live location.</span>
+      </div>
+    </div>
+
+    <div style="background:#FFFFFF;border:1px solid #D5E0EF;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:14px">
+      <h2 style="margin:0;font-size:17px;font-weight:700;color:#1A1716">Quick actions</h2>
+      <a href="#share" style="display:flex;align-items:center;gap:12px;color:#1A1716;min-height:44px">
+        <span style="width:38px;height:38px;border-radius:13px;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></span>
+        <span style="flex-grow:1;font-size:14.5px;font-weight:600">Share live trip</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8C8784" stroke-width="2" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
+      </a>
+      <a href="#contact" style="display:flex;align-items:center;gap:12px;color:#1A1716;min-height:44px">
+        <span style="width:38px;height:38px;border-radius:13px;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A15 15 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></span>
+        <span style="flex-grow:1;font-size:14.5px;font-weight:600">Call emergency contact</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8C8784" stroke-width="2" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
+      </a>
+      <a href="#support" style="display:flex;align-items:center;gap:12px;color:#1A1716;min-height:44px">
+        <span style="width:38px;height:38px;border-radius:13px;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12a8 8 0 0 1 16 0v5a3 3 0 0 1-3 3h-2"/><rect x="3" y="11" width="4" height="6" rx="1.5"/><rect x="17" y="11" width="4" height="6" rx="1.5"/></svg></span>
+        <span style="flex-grow:1;font-size:14.5px;font-weight:600">EarlyGo control room</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8C8784" stroke-width="2" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
+      </a>
+    </div>
+
+    <div style="background:#FFFFFF;border:1px solid #D5E0EF;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px">
+      <h2 style="margin:0;font-size:17px;font-weight:700;color:#1A1716">Report an issue</h2>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <span style="font-size:12.5px;font-weight:600;color:#1A1716;background:#F4F8FC;border-radius:999px;padding:8px 13px">Rash driving</span>
+        <span style="font-size:12.5px;font-weight:600;color:#1A1716;background:#F4F8FC;border-radius:999px;padding:8px 13px">Route deviation</span>
+        <span style="font-size:12.5px;font-weight:600;color:#1A1716;background:#F4F8FC;border-radius:999px;padding:8px 13px">Late arrival</span>
+        <span style="font-size:12.5px;font-weight:600;color:#1A1716;background:#F4F8FC;border-radius:999px;padding:8px 13px">Cleanliness</span>
+        <span style="font-size:12.5px;font-weight:600;color:#1A1716;background:#F4F8FC;border-radius:999px;padding:8px 13px">Behaviour</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:7px">
+        <label for="note" style="font-size:12.5px;font-weight:600;color:#76726F">Add a note</label>
+        <textarea id="note" rows="3" style="font:inherit;font-size:14px;color:#1A1716;border:1.5px solid #D5E0EF;border-radius:12px;padding:11px 13px;resize:none;background:#FFFFFF">Driver skipped the JNTU stop this morning.</textarea>
+      </div>
+      <button type="button" style="font:inherit;min-height:48px;border-radius:12px;border:1.5px solid #1C4E8C;background:#FFFFFF;color:#1C4E8C;font-size:14.5px;font-weight:700;cursor:pointer">Submit report</button>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

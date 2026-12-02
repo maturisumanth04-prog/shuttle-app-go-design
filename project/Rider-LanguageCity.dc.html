@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Language and city</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <header style="padding:22px 20px 0;display:flex;align-items:center;gap:14px;flex-shrink:0">
+    <a href="Rider-Onboard3.dc.html" aria-label="Back" style="width:40px;height:40px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716;flex-shrink:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m14 6-6 6 6 6"></path></svg></a>
+    <svg viewBox="0 0 150 34" role="img" aria-label="EarlyGo" style="width:104px;height:auto"><text x="0" y="25" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="27" letter-spacing="-1.2"><tspan fill="#1C4E8C">Early</tspan><tspan fill="#2A5FA0">Go</tspan></text><circle cx="139" cy="9" r="3.4" fill="#5E8FC6"></circle></svg>
+  </header>
+
+  <div style="flex-grow:1;overflow:hidden;padding:22px 20px 20px;display:flex;flex-direction:column;gap:14px">
+
+    <div style="display:flex;flex-direction:column;gap:7px;flex-shrink:0">
+      <h1 style="margin:0;font-size:27px;font-weight:700;color:#1A1716;letter-spacing:-.026em;line-height:1.16">Set up the basics</h1>
+      <p style="margin:0;font-size:14.5px;color:#76726F;line-height:1.5">Pick a language and the city you travel in. Both can change later in Settings.</p>
+    </div>
+
+    <span style="font-size:12px;font-weight:700;letter-spacing:.1em;color:#5E8FC6;flex-shrink:0">LANGUAGE</span>
+    <div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:9px;flex-shrink:0">
+      <sc-for list="{{langs}}" as="l">
+        <button type="button" onClick="{{l.pick}}" aria-pressed="{{l.pressed}}" style="{{l.card}}">
+          <span style="font-size:15.5px;font-weight:600;color:#1A1716">{{l.native}}</span>
+          <span style="font-size:12px;color:#76726F">{{l.name}}</span>
+        </button>
+      </sc-for>
+    </div>
+
+    <span style="font-size:12px;font-weight:700;letter-spacing:.1em;color:#5E8FC6;flex-shrink:0">CITY</span>
+    <div style="display:flex;flex-direction:column;gap:9px;flex-shrink:0">
+      <sc-for list="{{cities}}" as="c">
+        <button type="button" onClick="{{c.pick}}" aria-pressed="{{c.pressed}}" style="{{c.card}}">
+          <span style="display:flex;align-items:center;gap:11px;width:100%">
+            <span style="flex-grow:1;text-align:left;display:flex;flex-direction:column;gap:2px">
+              <span style="font-size:15.5px;font-weight:600;color:#1A1716">{{c.name}}</span>
+              <span style="font-size:12px;color:#76726F">{{c.detail}}</span>
+            </span>
+            <span style="{{c.radio}}"><span style="{{c.dot}}"></span></span>
+          </span>
+        </button>
+      </sc-for>
+    </div>
+
+    <div style="margin-top:auto;display:flex;flex-direction:column;gap:12px;flex-shrink:0">
+      <p style="margin:0;font-size:12.5px;color:#8C8784;line-height:1.5">We only use your city to show the routes that actually run near you.</p>
+      <a href="Rider-Login.dc.html" style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:15px;background:#1C4E8C;color:#FFFFFF;font-size:16px;font-weight:600">Continue</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { lang: 'en', city: 'hyd' };
+  }
+  renderVals() {
+    var self = this;
+    var langData = [
+      { id: 'en', native: 'English', name: 'English' },
+      { id: 'te', native: 'తెలుగు', name: 'Telugu' },
+      { id: 'hi', native: 'हिंदी', name: 'Hindi' },
+      { id: 'kn', native: 'ಕನ್ನಡ', name: 'Kannada' }
+    ];
+    var cityData = [
+      { id: 'hyd', name: 'Hyderabad', detail: '34 routes, 1,200 stops' },
+      { id: 'blr', name: 'Bengaluru', detail: '18 routes, 640 stops' },
+      { id: 'other', name: 'Somewhere else', detail: 'Tell us where and we will let you know' }
+    ];
+    var langs = langData.map(function (l) {
+      var on = l.id === self.state.lang;
+      return {
+        native: l.native, name: l.name,
+        pressed: on ? 'true' : 'false',
+        card: 'font:inherit;display:flex;flex-direction:column;gap:3px;align-items:flex-start;padding:13px 14px;border-radius:15px;cursor:pointer;min-height:60px;'
+          + (on ? 'background:#FFFFFF;border:2px solid #1C4E8C' : 'background:#EEF3FA;border:2px solid #EEF3FA'),
+        pick: function () { self.setState({ lang: l.id }); }
+      };
+    });
+    var cities = cityData.map(function (c) {
+      var on = c.id === self.state.city;
+      return {
+        name: c.name, detail: c.detail,
+        pressed: on ? 'true' : 'false',
+        card: 'font:inherit;width:100%;display:flex;padding:13px 14px;border-radius:15px;cursor:pointer;min-height:60px;'
+          + (on ? 'background:#FFFFFF;border:2px solid #1C4E8C' : 'background:#EEF3FA;border:2px solid #EEF3FA'),
+        radio: 'width:24px;height:24px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;align-self:center;'
+          + (on ? 'background:#1C4E8C;border:0' : 'background:#FFFFFF;border:2px solid #A9C2E0'),
+        dot: on ? 'width:8px;height:8px;border-radius:50%;background:#FFFFFF' : 'display:none',
+        pick: function () { self.setState({ city: c.id }); }
+      };
+    });
+    return { langs: langs, cities: cities };
+  }
+}
+</script>
+</body>
+</html>

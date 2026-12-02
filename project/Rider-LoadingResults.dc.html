@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Finding shuttles</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.008em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <header style="padding:22px 20px 0;display:flex;align-items:center;gap:14px;flex-shrink:0">
+    <a href="Rider-ShuttleRoutes.dc.html" aria-label="Back" style="width:40px;height:40px;border-radius:50%;border:1px solid #ECE8E3;display:flex;align-items:center;justify-content:center;color:#1A1716;flex-shrink:0"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m14 6-6 6 6 6"></path></svg></a>
+    <span style="font-size:16px;font-weight:500;color:#1A1716">Kukatpally to Gachibowli</span>
+  </header>
+
+  <div style="flex-grow:1;overflow:hidden;padding:20px 20px 20px;display:flex;flex-direction:column;gap:16px">
+
+    <div style="display:flex;align-items:center;gap:11px;flex-shrink:0">
+      <svg width="17" height="17" viewBox="0 0 24 24" role="img" aria-label="Searching" style="flex-shrink:0">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="#ECE8E3" stroke-width="2"></circle>
+        <path d="M12 3a9 9 0 0 1 9 9" fill="none" stroke="#1C4E8C" stroke-width="2" stroke-linecap="round"></path>
+      </svg>
+      <span style="font-size:14px;font-weight:400;color:#6B6763">Looking for shuttles on this route</span>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px;flex-shrink:0">
+      <sc-for list="{{rows}}" as="r" hint-placeholder-count="4">
+        <div style="{{r.card}}">
+          <div style="display:flex;align-items:center;gap:14px">
+            <span style="display:flex;flex-direction:column;gap:7px;width:62px">
+              <span style="{{r.bar18}}"></span>
+              <span style="{{r.bar12}}"></span>
+            </span>
+            <span style="flex-grow:1;display:flex;flex-direction:column;gap:7px;min-width:0">
+              <span style="{{r.barWide}}"></span>
+              <span style="{{r.barMid}}"></span>
+            </span>
+            <span style="{{r.barPrice}}"></span>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+
+    <div style="margin-top:auto;text-align:center;flex-shrink:0">
+      <span style="font-size:12.5px;font-weight:400;color:#9A948E">This usually takes a second or two</span>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    var fill = 'background:#F1F4F9;border-radius:4px;display:block;height:';
+    var rows = [1, 0.86, 0.72, 0.58].map(function (o) {
+      return {
+        card: 'border:1px solid #ECE8E3;border-radius:14px;padding:15px;opacity:' + o,
+        bar18: fill + '16px;width:54px',
+        bar12: fill + '10px;width:40px',
+        barWide: fill + '12px;width:84%',
+        barMid: fill + '10px;width:56%',
+        barPrice: fill + '16px;width:40px;flex-shrink:0'
+      };
+    });
+    return { rows: rows };
+  }
+}
+</script>
+</body>
+</html>

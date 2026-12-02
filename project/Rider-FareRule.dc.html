@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How the fare adds up</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}
+.ph{width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column;overflow:hidden}
+.sb{height:44px;display:flex;align-items:flex-end;padding:0 20px 2px;font-size:12px;font-weight:600;color:#121212;flex-shrink:0}
+.hd{padding:6px 20px 14px;display:flex;align-items:center;gap:13px;flex-shrink:0}
+.bk{width:42px;height:42px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#121212;flex-shrink:0}
+.h1{font-size:25px;font-weight:700;color:#121212;letter-spacing:-.026em;line-height:1.2}
+.h2{font-size:18px;font-weight:700;color:#121212;letter-spacing:-.018em}
+.bd{flex-grow:1;overflow:hidden;padding:0 20px 20px;display:flex;flex-direction:column;gap:12px}
+.sub{font-size:14px;font-weight:400;color:#6E6A66;line-height:1.55}
+.card{background:#FFFFFF;border:1px solid #D5E0EF;border-radius:16px;padding:15px 16px}
+.cream{background:#EEF3FA;border-radius:16px;padding:15px 16px}
+.row{display:flex;align-items:center;gap:13px}
+.t1{font-size:15px;font-weight:700;color:#121212}
+.t2{font-size:12.5px;font-weight:400;color:#6E6A66}
+.on{border:1.5px solid #1C4E8C;background:#FFFFFF}
+.ic{width:44px;height:44px;border-radius:13px;background:#E9F0F9;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.btn{height:56px;border-radius:14px;background:#1C4E8C;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700;flex-shrink:0}
+.btn2{height:56px;border-radius:14px;background:#FFFFFF;border:1.5px solid #B4CEEC;color:#1C4E8C;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700;flex-shrink:0}
+.lbl{font-size:12.5px;font-weight:700;color:#5E8FC6;letter-spacing:.09em;flex-shrink:0}
+.ring{width:22px;height:22px;border-radius:50%;border:1.5px solid #DCCCD1;flex-shrink:0}
+.ringOn{width:22px;height:22px;border-radius:50%;border:6.5px solid #1C4E8C;flex-shrink:0}
+.pill{min-height:30px;padding:0 12px;border-radius:999px;display:flex;align-items:center;font-size:12px;font-weight:700;flex-shrink:0}
+.foot{font-size:12px;color:#9A948E;text-align:center;flex-shrink:0}
+.dv{height:1px;background:#E3EAF4;flex-shrink:0}
+.map{flex-shrink:0;position:relative;background:#E9EDE8;overflow:hidden}
+.sheet{flex-grow:1;background:#FFFFFF;border-radius:22px 22px 0 0;margin-top:-22px;position:relative;padding:16px 20px 20px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.mbk{position:absolute;top:18px;left:18px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;box-shadow:0 2px 10px rgba(18,18,18,.18);display:flex;align-items:center;justify-content:center;color:#121212}
+.act{flex-grow:1;min-height:62px;border:1px solid #D5E0EF;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:11.5px;font-weight:700;color:#121212}
+.tab{flex-grow:1;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:10.5px;font-weight:600;color:#9A948E}
+</style>
+</helmet>
+
+<div style="width:1400px;height:900px;background:#FFFFFF;padding:44px 48px;display:flex;flex-direction:column;gap:24px">
+
+  <div style="display:flex;align-items:flex-end;gap:20px;flex-shrink:0">
+    <span style="flex-grow:1;display:flex;flex-direction:column;gap:9px">
+      <span class="lbl">EARLYGO · TAXI FARE</span>
+      <span style="font-size:31px;font-weight:700;color:#121212;letter-spacing:-.028em">How the fare adds up, and the one number to fix in the deck</span>
+    </span>
+    <span style="max-width:470px;font-size:14px;font-weight:400;color:#6E6A66;line-height:1.65">The reference deck prices two different journeys and lays them out as one continuous flow. That is what reads as a fare error. Both sets of arithmetic are correct on their own.</span>
+  </div>
+
+  <div style="flex-grow:1;display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;align-items:start;min-height:0">
+
+    <div class="card" style="padding:22px;display:flex;flex-direction:column;gap:15px">
+      <span class="lbl" style="color:#9A948E;letter-spacing:.07em">WHAT THE RIDER IS SHOWN, IN ORDER</span>
+      <div style="display:flex;gap:12px">
+  <span class="pill" style="background:#E9F1FA;color:#1C4E8C;min-height:26px;width:26px;padding:0;justify-content:center;font-size:12px">1</span>
+  <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:3px">
+    <span class="t1" style="font-size:14px">Choose a ride · ₹702</span>
+    <span class="t2" style="line-height:1.5">The estimate, with tax in it. No surge, so this number does not move on its own.</span>
+  </span></div>
+      <div class="dv"></div>
+      <div style="display:flex;gap:12px">
+  <span class="pill" style="background:#E9F1FA;color:#1C4E8C;min-height:26px;width:26px;padding:0;justify-content:center;font-size:12px">2</span>
+  <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:3px">
+    <span class="t1" style="font-size:14px">Pay with · ₹652</span>
+    <span class="t2" style="line-height:1.5">EARLY50 takes ₹50 off. The screen keeps both numbers so the drop is visible.</span>
+  </span></div>
+      <div class="dv"></div>
+      <div style="display:flex;gap:12px">
+  <span class="pill" style="background:#E9F1FA;color:#1C4E8C;min-height:26px;width:26px;padding:0;justify-content:center;font-size:12px">3</span>
+  <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:3px">
+    <span class="t1" style="font-size:14px">On the trip · ₹652</span>
+    <span class="t2" style="line-height:1.5">The same number the rider agreed to, repeated so nobody wonders.</span>
+  </span></div>
+      <div class="dv"></div>
+      <div style="display:flex;gap:12px">
+  <span class="pill" style="background:#E9F1FA;color:#1C4E8C;min-height:26px;width:26px;padding:0;justify-content:center;font-size:12px">4</span>
+  <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:3px">
+    <span class="t1" style="font-size:14px">You have arrived · ₹652</span>
+    <span class="t2" style="line-height:1.5">What comes out of the wallet. Waiting and toll are already in it.</span>
+  </span></div>
+      <div class="dv"></div>
+      <div style="display:flex;gap:12px">
+  <span class="pill" style="background:#E7F3EC;color:#1D6340;min-height:26px;width:26px;padding:0;justify-content:center;font-size:12px">5</span>
+  <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:3px">
+    <span class="t1" style="font-size:14px">Receipt · ₹702</span>
+    <span class="t2" style="line-height:1.5">₹652 plus the ₹50 tip the rider chose. The only place the total rises after arrival.</span>
+  </span></div>
+    </div>
+
+    <div class="card" style="padding:22px;display:flex;flex-direction:column;gap:14px">
+      <span class="lbl" style="color:#9A948E;letter-spacing:.07em">THE ARITHMETIC ON THE RECEIPT</span>
+      <span class="t2">KPHB Y junction to Rajiv Gandhi airport · 32.4 km · 55 min</span>
+      <div style="display:flex;flex-direction:column;gap:11px">
+        <div style="display:flex;align-items:baseline;gap:12px">
+  <span style="flex-grow:1;min-width:0;font-size:13.5px;font-weight:400;color:#4A4644">Base fare</span>
+  <span style="flex-shrink:0;font-size:13.5px;font-weight:600;color:#121212;font-variant-numeric:tabular-nums">₹120</span></div>
+        <div style="display:flex;align-items:baseline;gap:12px">
+  <span style="flex-grow:1;min-width:0;font-size:13.5px;font-weight:400;color:#4A4644">32.4 km at ₹15 a km</span>
+  <span style="flex-shrink:0;font-size:13.5px;font-weight:600;color:#121212;font-variant-numeric:tabular-nums">₹486</span></div>
+        <div style="display:flex;align-items:baseline;gap:12px">
+  <span style="flex-grow:1;min-width:0;font-size:13.5px;font-weight:400;color:#4A4644">Waiting 10 min at ₹2</span>
+  <span style="flex-shrink:0;font-size:13.5px;font-weight:600;color:#121212;font-variant-numeric:tabular-nums">₹20</span></div>
+        <div style="display:flex;align-items:baseline;gap:12px">
+  <span style="flex-grow:1;min-width:0;font-size:13.5px;font-weight:400;color:#4A4644">Outer ring road toll</span>
+  <span style="flex-shrink:0;font-size:13.5px;font-weight:600;color:#121212;font-variant-numeric:tabular-nums">₹55</span></div>
+        <div class="dv"></div>
+        <div style="display:flex;align-items:baseline;gap:12px">
+  <span style="flex-grow:1;min-width:0;font-size:13.5px;font-weight:600;color:#121212">Fare before discount</span>
+  <span style="flex-shrink:0;font-size:13.5px;font-weight:600;color:#121212;font-variant-numeric:tabular-nums">₹681</span></div>
+        <div style="display:flex;align-items:baseline;gap:12px">
+  <span style="flex-grow:1;min-width:0;font-size:13.5px;font-weight:600;color:#1D6340">EARLY50 discount</span>
+  <span style="flex-shrink:0;font-size:13.5px;font-weight:600;color:#1D6340;font-variant-numeric:tabular-nums">−₹50</span></div>
+        <div style="display:flex;align-items:baseline;gap:12px">
+  <span style="flex-grow:1;min-width:0;font-size:13.5px;font-weight:400;color:#4A4644">GST at 5 percent</span>
+  <span style="flex-shrink:0;font-size:13.5px;font-weight:600;color:#121212;font-variant-numeric:tabular-nums">₹21</span></div>
+        <div class="dv"></div>
+        <div style="display:flex;align-items:baseline;gap:12px">
+  <span style="flex-grow:1;min-width:0;font-size:13.5px;font-weight:600;color:#121212">Charged to the wallet</span>
+  <span style="flex-shrink:0;font-size:13.5px;font-weight:600;color:#121212;font-variant-numeric:tabular-nums">₹652</span></div>
+        <div style="display:flex;align-items:baseline;gap:12px">
+  <span style="flex-grow:1;min-width:0;font-size:13.5px;font-weight:400;color:#4A4644">Tip to Satish</span>
+  <span style="flex-shrink:0;font-size:13.5px;font-weight:600;color:#121212;font-variant-numeric:tabular-nums">₹50</span></div>
+      </div>
+      <div class="dv"></div>
+      <div style="display:flex;align-items:baseline;gap:12px">
+        <span style="flex-grow:1;font-size:16px;font-weight:700;color:#121212">Total on the receipt</span>
+        <span style="flex-shrink:0;font-size:21px;font-weight:700;color:#1C4E8C;font-variant-numeric:tabular-nums">₹702</span>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div style="background:#FDF2E2;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:13px">
+        <span class="lbl" style="color:#A8600A;letter-spacing:.07em">WHAT THE DECK ACTUALLY HAS</span>
+        <span style="font-size:13.5px;font-weight:400;color:#8A5008;line-height:1.6">Pages 13 and 15 price a <b style="font-weight:700">14 km Gachibowli trip at ₹233</b>. Pages 16, 19, 24 and 25 then show <b style="font-weight:700">₹640, ₹652 and ₹702</b> on what reads as the same ride. Those belong to the <b style="font-weight:700">32.4 km airport trip</b> the later screens actually describe.</span>
+        <span style="font-size:13.5px;font-weight:400;color:#8A5008;line-height:1.6">Only one figure is genuinely wrong. <b style="font-weight:700">₹640 should be ₹652</b> on Pay with and On the trip, because the ₹21 GST was left out.</span>
+      </div>
+
+      <div class="card" style="padding:22px;display:flex;flex-direction:column;gap:13px">
+        <span class="lbl" style="color:#9A948E;letter-spacing:.07em">WHAT CHANGED IN THESE SCREENS</span>
+        <div style="display:flex;flex-direction:column;gap:11px">
+          <span style="display:flex;gap:11px;font-size:13.5px;font-weight:400;color:#121212;line-height:1.55"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1D6340" stroke-width="2.6" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"></path></svg><span style="flex-grow:1">One journey throughout: KPHB Y junction to Airport Terminal 1.</span></span>
+          <span style="display:flex;gap:11px;font-size:13.5px;font-weight:400;color:#121212;line-height:1.55"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1D6340" stroke-width="2.6" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"></path></svg><span style="flex-grow:1">Choose a ride repriced to airport fares, so ₹702 leads into ₹652.</span></span>
+          <span style="display:flex;gap:11px;font-size:13.5px;font-weight:400;color:#121212;line-height:1.55"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1D6340" stroke-width="2.6" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"></path></svg><span style="flex-grow:1">₹640 corrected to ₹652 wherever it appeared.</span></span>
+          <span style="display:flex;gap:11px;font-size:13.5px;font-weight:400;color:#121212;line-height:1.55"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1D6340" stroke-width="2.6" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"></path></svg><span style="flex-grow:1">The tip is the only thing that moves the total after arrival.</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1400,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

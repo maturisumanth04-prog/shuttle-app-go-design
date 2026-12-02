@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Revenue and reports</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em;background:#FFFFFF}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="display:flex;flex-wrap:wrap;min-height:1024px;background:#FFFFFF">
+  <aside style="width:248px;flex-shrink:0;background:#1A1716;padding:26px 16px;display:flex;flex-direction:column;gap:5px">
+    <svg viewBox="0 0 150 34" role="img" aria-label="EarlyGo" style="width:150px;height:auto;margin:4px 6px 10px"><text x="0" y="25" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="27" letter-spacing="-1.2"><tspan fill="#FFFFFF">Early</tspan><tspan fill="#FFFFFF">Go</tspan></text><circle cx="139" cy="9" r="3.4" fill="#9FB8D8"></circle></svg>
+    <span style="font-size:10.5px;letter-spacing:.14em;color:#8C94A1;font-weight:600;padding:8px 10px">VENDOR &amp; ADMIN</span>
+    <a href="AdminDashboard.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"></rect><rect x="13" y="3" width="8" height="5" rx="1.5"></rect><rect x="13" y="10" width="8" height="11" rx="1.5"></rect><rect x="3" y="13" width="8" height="8" rx="1.5"></rect></svg>Dashboard</a>
+    <a href="AdminOperations.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 16V6h14v10"></path><path d="M4 16h16v3H4z"></path></svg>Routes, trips &amp; seats</a>
+    <a href="AdminFleet.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 17v-4l2-5h12l2 5v4"></path><path d="M3 17h18v2H3z"></path></svg>Fleet &amp; drivers</a>
+    <a href="AdminPasses.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"></rect><path d="M9 6v12"></path></svg>Pass management</a>
+    <a href="AdminVendors.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect><path d="M9 20v-5h6v5M8 8h2M14 8h2M8 11h2M14 11h2"></path></svg>Vendors &amp; tenants</a>
+    <a href="AdminReports.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;background:#243041;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19V9M12 19V5M19 19v-7"></path></svg>Revenue &amp; reports</a>
+  </aside>
+  <main style="flex:999 1 580px;min-width:0;padding:26px 32px 32px;display:flex;flex-direction:column;gap:20px">
+    <div style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px;padding-bottom:18px;border-bottom:1px solid #D5E0EF">
+      <div style="flex-grow:1;min-width:240px">
+        <h1 style="margin:0;font-size:26px;font-weight:700;letter-spacing:-.022em;color:#1A1716">Revenue &amp; reports</h1>
+        <p style="margin:7px 0 0;font-size:13.5px;color:#76726F">October 2026 · all services</p>
+      </div>
+      <span style="display:flex;align-items:center;gap:8px;height:46px;padding:0 17px;border-radius:12px;border:1px solid #D5E0EF;font-size:13px;color:#1A1716;font-weight:500">This month<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#76726F" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></span>
+      <button type="button" style="font:inherit;display:flex;align-items:center;gap:8px;height:46px;padding:0 20px;border-radius:12px;border:0;background:#1C4E8C;color:#FFFFFF;font-size:13.5px;font-weight:600;cursor:pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5"></path><path d="M4 20h16"></path></svg>Export all</button>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:14px">
+      <div style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;min-height:116px;justify-content:center;display:flex;flex-direction:column;gap:7px"><span style="font-size:12px;color:#76726F">Gross revenue</span><span style="font-size:24px;font-weight:700;color:#1A1716">₹ 92.4L</span><span style="font-size:11.5px;color:#157F3F;font-weight:600">Up 11% on September</span></div>
+      <div style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;min-height:116px;justify-content:center;display:flex;flex-direction:column;gap:7px"><span style="font-size:12px;color:#76726F">Subscriptions</span><span style="font-size:24px;font-weight:700;color:#1A1716">₹ 61.8L</span><span style="font-size:11.5px;color:#76726F">67% of revenue</span></div>
+      <div style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;min-height:116px;justify-content:center;display:flex;flex-direction:column;gap:7px"><span style="font-size:12px;color:#76726F">Vendor payouts</span><span style="font-size:24px;font-weight:700;color:#1A1716">₹ 58.1L</span><span style="font-size:11.5px;color:#76726F">Settled weekly</span></div>
+      <div style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;min-height:116px;justify-content:center;display:flex;flex-direction:column;gap:7px"><span style="font-size:12px;color:#76726F">Refunds</span><span style="font-size:24px;font-weight:700;color:#C77A14">₹ 1.2L</span><span style="font-size:11.5px;color:#76726F">1.3% of revenue</span></div>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:16px">
+      <div style="flex:999 1 430px;min-width:0;border:1px solid #D5E0EF;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px">
+        <div style="display:flex;align-items:center"><h2 style="margin:0;flex-grow:1;font-size:17px;font-weight:700;color:#1A1716">Revenue by month</h2><span style="display:flex;gap:12px"><span style="display:flex;align-items:center;gap:6px;font-size:11.5px;color:#4A4644"><span style="width:12px;height:12px;border-radius:3px;background:#1C4E8C"></span>Subscriptions</span><span style="display:flex;align-items:center;gap:6px;font-size:11.5px;color:#4A4644"><span style="width:12px;height:12px;border-radius:3px;background:#E4EDF7"></span>Single rides</span></span></div>
+        <div style="display:flex;align-items:flex-end;gap:14px;height:190px">
+          <span style="flex-grow:1;display:flex;flex-direction:column;align-items:center;gap:7px"><span style="width:100%;display:flex;flex-direction:column;justify-content:flex-end;height:160px"><span style="height:34px;background:#E4EDF7;border-radius:7px 7px 0 0"></span><span style="height:78px;background:#1C4E8C"></span></span><span style="font-size:11px;color:#76726F">Jun</span></span>
+          <span style="flex-grow:1;display:flex;flex-direction:column;align-items:center;gap:7px"><span style="width:100%;display:flex;flex-direction:column;justify-content:flex-end;height:160px"><span style="height:30px;background:#E4EDF7;border-radius:7px 7px 0 0"></span><span style="height:88px;background:#1C4E8C"></span></span><span style="font-size:11px;color:#76726F">Jul</span></span>
+          <span style="flex-grow:1;display:flex;flex-direction:column;align-items:center;gap:7px"><span style="width:100%;display:flex;flex-direction:column;justify-content:flex-end;height:160px"><span style="height:36px;background:#E4EDF7;border-radius:7px 7px 0 0"></span><span style="height:94px;background:#1C4E8C"></span></span><span style="font-size:11px;color:#76726F">Aug</span></span>
+          <span style="flex-grow:1;display:flex;flex-direction:column;align-items:center;gap:7px"><span style="width:100%;display:flex;flex-direction:column;justify-content:flex-end;height:160px"><span style="height:32px;background:#E4EDF7;border-radius:7px 7px 0 0"></span><span style="height:102px;background:#1C4E8C"></span></span><span style="font-size:11px;color:#76726F">Sep</span></span>
+          <span style="flex-grow:1;display:flex;flex-direction:column;align-items:center;gap:7px"><span style="width:100%;display:flex;flex-direction:column;justify-content:flex-end;height:160px"><span style="height:38px;background:#E4EDF7;border-radius:7px 7px 0 0"></span><span style="height:118px;background:#1C4E8C"></span></span><span style="font-size:11px;font-weight:600;color:#1C4E8C">Oct</span></span>
+        </div>
+      </div>
+
+      <div style="flex:1 1 300px;min-width:0;border:1px solid #D5E0EF;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:13px">
+        <h2 style="margin:0;font-size:17px;font-weight:700;color:#1A1716">Top routes by revenue</h2>
+        <span style="display:flex;align-items:center;gap:11px"><span style="width:76px;font-size:12.5px;color:#4A4644">C-04 KPHB</span><span style="flex-grow:1;height:11px;border-radius:999px;background:#E9F0F9;overflow:hidden"><span style="display:block;width:92%;height:11px;background:#1C4E8C"></span></span><span style="font-size:12px;font-weight:600;color:#1A1716">₹14.2L</span></span>
+        <span style="display:flex;align-items:center;gap:11px"><span style="width:76px;font-size:12.5px;color:#4A4644">R-12 KPHB</span><span style="flex-grow:1;height:11px;border-radius:999px;background:#E9F0F9;overflow:hidden"><span style="display:block;width:74%;height:11px;background:#1C4E8C"></span></span><span style="font-size:12px;font-weight:600;color:#1A1716">₹11.4L</span></span>
+        <span style="display:flex;align-items:center;gap:11px"><span style="width:76px;font-size:12.5px;color:#4A4644">C-11 Secbad</span><span style="flex-grow:1;height:11px;border-radius:999px;background:#E9F0F9;overflow:hidden"><span style="display:block;width:58%;height:11px;background:#5E8FC6"></span></span><span style="font-size:12px;font-weight:600;color:#1A1716">₹8.9L</span></span>
+        <span style="display:flex;align-items:center;gap:11px"><span style="width:76px;font-size:12.5px;color:#4A4644">R-18 Miyapur</span><span style="flex-grow:1;height:11px;border-radius:999px;background:#E9F0F9;overflow:hidden"><span style="display:block;width:41%;height:11px;background:#E4EDF7"></span></span><span style="font-size:12px;font-weight:600;color:#1A1716">₹6.3L</span></span>
+        <p style="margin:0;font-size:11.5px;color:#76726F;line-height:1.5">R-18 is the weakest earner against its running cost. Worth merging with R-12 off-peak.</p>
+      </div>
+    </div>
+
+    <div style="border:1px solid #D5E0EF;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px">
+      <h2 style="margin:0;font-size:17px;font-weight:700;color:#1A1716">Report library</h2>
+      <div style="display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:12px">
+        <a href="#x1" style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:7px;color:#1A1716"><span style="font-size:13.5px;font-weight:600">Revenue summary</span><span style="font-size:11.5px;color:#76726F">Bookings, subscriptions and collections</span></a>
+        <a href="#x2" style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:7px;color:#1A1716"><span style="font-size:13.5px;font-weight:600">Passenger activity</span><span style="font-size:11.5px;color:#76726F">Travel frequency and pass usage</span></a>
+        <a href="#x3" style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:7px;color:#1A1716"><span style="font-size:13.5px;font-weight:600">Route utilisation</span><span style="font-size:11.5px;color:#76726F">Occupancy and demand patterns</span></a>
+        <a href="#x4" style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:7px;color:#1A1716"><span style="font-size:13.5px;font-weight:600">Vehicle performance</span><span style="font-size:11.5px;color:#76726F">Utilisation, fuel and maintenance</span></a>
+        <a href="#x5" style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:7px;color:#1A1716"><span style="font-size:13.5px;font-weight:600">Driver performance</span><span style="font-size:11.5px;color:#76726F">Punctuality, ratings and completion</span></a>
+        <a href="#x6" style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:7px;color:#1A1716"><span style="font-size:13.5px;font-weight:600">Attendance</span><span style="font-size:11.5px;color:#76726F">Boarding records for passengers and drivers</span></a>
+        <a href="#x7" style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:7px;color:#1A1716"><span style="font-size:13.5px;font-weight:600">Incident log</span><span style="font-size:11.5px;color:#76726F">SOS alerts and resolutions</span></a>
+        <a href="#x8" style="border:1px solid #D5E0EF;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:7px;color:#1A1716"><span style="font-size:13.5px;font-weight:600">Vendor settlement</span><span style="font-size:11.5px;color:#76726F">Payouts by vendor and period</span></a>
+      </div>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1024}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

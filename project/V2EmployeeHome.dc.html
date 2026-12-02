@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Employee home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}
+.bar{height:44px;padding:0 22px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0;font-size:14px;font-weight:600;color:#1A1716}
+.card{background:#FFFFFF;border:1px solid #ECE8E3;border-radius:16px;padding:16px;flex-shrink:0}
+.tile{flex:1;border-radius:16px;padding:13px 8px;display:flex;flex-direction:column;align-items:center;gap:8px;color:#1A1716;font-size:11.5px;font-weight:500;text-align:center;line-height:1.3}
+.row{display:flex;align-items:center;gap:12px}
+.chip{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.t1{font-size:14.5px;font-weight:600;color:#1A1716}
+.t2{font-size:12px;font-weight:400;color:#6B6763}
+.dv{padding-top:14px;border-top:1px solid #ECE8E3}
+.nv{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:10.5px;font-weight:500;color:#9A948E}
+.nvOn{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:10.5px;font-weight:600;color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#F1F4F9;display:flex;flex-direction:column">
+
+  <div class="bar">
+    <span>9:41</span>
+    <span style="display:flex;align-items:center;gap:6px">
+      <svg width="17" height="11" viewBox="0 0 17 11" fill="#1A1716" aria-hidden="true"><rect y="7.5" width="3" height="3.5" rx="1"></rect><rect x="4.6" y="5.2" width="3" height="5.8" rx="1"></rect><rect x="9.2" y="2.8" width="3" height="8.2" rx="1"></rect><rect x="13.8" width="3" height="11" rx="1"></rect></svg>
+      <svg width="15" height="11" viewBox="0 0 15 11" fill="none" stroke="#1A1716" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M1 3.4a9.4 9.4 0 0 1 13 0"></path><path d="M3.5 6a6 6 0 0 1 8 0"></path><path d="M6 8.5a2.5 2.5 0 0 1 3 0"></path></svg>
+      <svg width="25" height="12" viewBox="0 0 25 12" aria-hidden="true"><rect x=".6" y=".6" width="21" height="10.8" rx="3.2" fill="none" stroke="#1A1716" stroke-opacity=".35"></rect><rect x="2.2" y="2.2" width="15" height="7.6" rx="2" fill="#1A1716"></rect></svg>
+    </span>
+  </div>
+
+  <div style="flex-grow:1;overflow:hidden;padding:4px 18px 0;display:flex;flex-direction:column;gap:14px">
+
+    <div class="row" style="flex-shrink:0">
+      <span style="width:46px;height:46px;border-radius:50%;background:#1C4E8C;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:600;flex-shrink:0">P</span>
+      <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+        <span class="t2">Good morning,</span>
+        <span style="font-size:17px;font-weight:600;color:#1A1716;letter-spacing:-.016em">Prudhvi Reddy</span>
+      </span>
+      <a href="CorpAnnounce.dc.html" aria-label="Notices, 2 new" style="position:relative;width:42px;height:42px;border-radius:14px;background:#FFFFFF;border:1px solid #ECE8E3;display:flex;align-items:center;justify-content:center;color:#1A1716;flex-shrink:0">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 10a6 6 0 1 1 12 0c0 3.2.7 4.8 1.6 5.8.4.5 0 1.2-.6 1.2H5c-.6 0-1-.7-.6-1.2C5.3 14.8 6 13.2 6 10z"></path><path d="M10 20a2.2 2.2 0 0 0 4 0"></path></svg>
+        <span style="position:absolute;top:8px;right:9px;width:8px;height:8px;border-radius:50%;background:#1C4E8C;border:1.5px solid #FFFFFF"></span>
+      </a>
+    </div>
+
+    <a href="V2EmpAllotment.dc.html" style="flex-shrink:0;border-radius:18px;background:#1C4E8C;padding:17px;display:flex;align-items:center;gap:13px;color:#FFFFFF">
+      <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:7px">
+        <span style="font-size:11.5px;font-weight:600;color:#C6DBF2;letter-spacing:.06em">GIVEN TO YOU BY THE DESK</span>
+        <span style="font-size:17px;font-weight:600;color:#FFFFFF;letter-spacing:-.016em">Route R-12, seat A2</span>
+        <span style="font-size:12.5px;font-weight:400;color:#C6DBF2">Monday to Thursday · 08:40 and 18:15</span>
+      </span>
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0" aria-hidden="true"><path d="m10 6 6 6-6 6"></path></svg>
+    </a>
+
+    <div style="display:flex;gap:10px;flex-shrink:0">
+      <a href="V2EmpAllotment.dc.html" class="tile" style="background:#E9F1FA">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="12" rx="3"></rect><path d="M4 10h16"></path><circle cx="8" cy="19" r="1.6"></circle><circle cx="16" cy="19" r="1.6"></circle></svg>
+        <span>My transport</span>
+      </a>
+      <a href="V2EmpConfirm.dc.html" class="tile" style="background:#E8F0F7">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2A5E8C" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3.5v3M16 3.5v3"></path></svg>
+        <span>Next week</span>
+      </a>
+      <a href="V2EmpRequest.dc.html" class="tile" style="background:#EAF2EE">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1D6340" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5" width="17" height="13" rx="3"></rect><path d="M8 10h8M8 13.5h5"></path></svg>
+        <span>Ask the desk</span>
+      </a>
+      <a href="CorpAnnounce.dc.html" class="tile" style="background:#FBF1E3">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#A8600A" stroke-width="1.8" aria-hidden="true"><path d="M4 9.5h3.5L13 5.5v13L7.5 14.5H4z"></path><path d="M16.5 9a4.4 4.4 0 0 1 0 6"></path></svg>
+        <span>Notices</span>
+      </a>
+    </div>
+
+    <div class="row" style="flex-shrink:0">
+      <span style="flex-grow:1;font-size:15px;font-weight:600;color:#1A1716;letter-spacing:-.012em">Your next pickup</span>
+      <a href="V2EmpConfirm.dc.html" style="font-size:12.5px;font-weight:600">Next week</a>
+    </div>
+
+    <div class="card" style="display:flex;flex-direction:column;gap:14px">
+      <div class="row">
+        <span style="flex-grow:1;font-size:13.5px;font-weight:600;color:#1A1716">Tomorrow, 23 October</span>
+        <span style="flex-shrink:0;font-size:11px;font-weight:600;color:#1D6340;background:#EAF2EE;border-radius:999px;padding:5px 10px">Seat held</span>
+      </div>
+
+      <div style="display:flex;gap:13px">
+        <span aria-hidden="true" style="flex-shrink:0;width:38px;display:flex;flex-direction:column;align-items:center;padding-top:5px">
+          <span style="width:9px;height:9px;border-radius:50%;border:2.5px solid #1C4E8C"></span>
+          <span style="width:2px;flex-grow:1;min-height:26px;background:#D9D3CC"></span>
+          <span style="width:9px;height:9px;border-radius:50%;background:#1A1716"></span>
+        </span>
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:18px">
+          <span style="display:flex;align-items:baseline;gap:11px">
+            <span style="font-size:14px;font-weight:600;color:#1A1716;font-variant-numeric:tabular-nums;flex-shrink:0">08:40</span>
+            <span style="font-size:13.5px;font-weight:400;color:#6B6763;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">Kondapur Circle</span>
+          </span>
+          <span style="display:flex;align-items:baseline;gap:11px">
+            <span style="font-size:14px;font-weight:600;color:#1A1716;font-variant-numeric:tabular-nums;flex-shrink:0">09:28</span>
+            <span style="font-size:13.5px;font-weight:400;color:#6B6763;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">Hitec City, Tower B</span>
+          </span>
+        </span>
+        <span style="flex-shrink:0;align-self:center;text-align:right;display:flex;flex-direction:column;gap:3px">
+          <span style="font-size:11.5px;font-weight:500;color:#9A948E">Seat</span>
+          <span style="font-size:17px;font-weight:600;color:#1A1716;letter-spacing:-.016em">A2</span>
+        </span>
+      </div>
+
+      <div style="display:flex;gap:9px;padding-top:14px;border-top:1px solid #ECE8E3">
+        <a href="V2EmpTracking.dc.html" style="flex:1;min-height:42px;border-radius:12px;background:#E9F1FA;display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;font-weight:600;color:#1C4E8C">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"></path><circle cx="12" cy="10" r="2.4"></circle></svg>
+          Track
+        </a>
+        <a href="V2EmpBoard.dc.html" style="flex:1;min-height:42px;border-radius:12px;background:#F1F4F9;display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;font-weight:600;color:#4A4644">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.6"></rect><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"></rect><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"></rect><path d="M13.5 13.5h3v3h-3zM19 19v1"></path></svg>
+          My pass
+        </a>
+        <a href="V2EmpConfirm.dc.html" aria-label="I will not travel tomorrow" style="flex-shrink:0;width:48px;min-height:42px;border-radius:12px;background:#E9F1FA;display:flex;align-items:center;justify-content:center;color:#1C4E8C">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 8l-8 8M8 8l8 8"></path></svg>
+        </a>
+      </div>
+    </div>
+
+    <a href="V2EmpRequest.dc.html" class="card" style="background:#FBF1E3;border-color:#EDD9B8;display:flex;align-items:center;gap:13px;color:#1A1716">
+      <span class="chip" style="background:#FFFFFF;color:#A8600A"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.2V12l3.2 2"></path></svg></span>
+      <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+        <span class="t1">Working late today?</span>
+        <span style="font-size:11.5px;font-weight:400;color:#8A5008">Tell the desk and they will put you on a late shuttle</span>
+      </span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#A8600A" stroke-width="2" style="flex-shrink:0" aria-hidden="true"><path d="m10 6 6 6-6 6"></path></svg>
+    </a>
+
+    <div class="card" style="display:flex;align-items:center;gap:14px">
+      <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:9px">
+        <span class="row" style="gap:9px">
+          <span class="t1">This month</span>
+          <span style="font-size:10.5px;font-weight:600;color:#1D6340;background:#EAF2EE;border-radius:999px;padding:4px 8px">Nothing to pay</span>
+        </span>
+        <span style="display:flex;align-items:baseline;gap:16px">
+          <span style="display:flex;flex-direction:column;gap:2px">
+            <span style="font-size:19px;font-weight:600;color:#1A1716;letter-spacing:-.018em;font-variant-numeric:tabular-nums">34</span>
+            <span style="font-size:11.5px;font-weight:400;color:#6B6763">trips taken</span>
+          </span>
+          <span style="display:flex;flex-direction:column;gap:2px">
+            <span style="font-size:19px;font-weight:600;color:#1A1716;letter-spacing:-.018em;font-variant-numeric:tabular-nums">2</span>
+            <span style="font-size:11.5px;font-weight:400;color:#6B6763">you missed</span>
+          </span>
+        </span>
+      </span>
+      <a href="V2EmpSummary.dc.html" aria-label="See all your trips" style="flex-shrink:0;width:54px;height:54px;border-radius:14px;background:#F1F4F9;display:flex;align-items:center;justify-content:center;color:#1A1716">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 20V12M12 20V5M19 20v-5"></path></svg>
+      </a>
+    </div>
+  </div>
+
+  <nav style="flex-shrink:0;background:#FFFFFF;border-top:1px solid #ECE8E3;padding:10px 8px 15px;display:flex">
+    <a href="V2EmployeeHome.dc.html" aria-current="page" class="nvOn">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z"></path></svg>Home</a>
+    <a href="V2EmpAllotment.dc.html" class="nv">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="4" y="4" width="16" height="12" rx="3"></rect><path d="M4 10h16"></path><circle cx="8" cy="19" r="1.5"></circle><circle cx="16" cy="19" r="1.5"></circle></svg>Transport</a>
+    <a href="V2EmpBoard.dc.html" class="nv">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="3"></rect><path d="M8 6v12"></path></svg>My pass</a>
+    <a href="V2EmpRequest.dc.html" class="nv">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.5" y="5" width="17" height="13" rx="3"></rect><path d="M8 10h8M8 13.5h5"></path></svg>Requests</a>
+    <a href="ProfileSettings.dc.html" class="nv">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="8.5" r="3.6"></circle><path d="M5 20c.9-3.6 3.6-5.5 7-5.5s6.1 1.9 7 5.5"></path></svg>Profile</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

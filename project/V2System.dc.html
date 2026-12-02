@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Role dashboard system</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}
+</style>
+</helmet>
+<div style="width:1400px;height:880px;background:#F1F4F9;padding:48px 52px;display:flex;flex-direction:column;gap:30px">
+
+  <div style="display:flex;align-items:flex-end;gap:20px;flex-shrink:0">
+    <span style="flex-grow:1;display:flex;flex-direction:column;gap:9px">
+      <span style="font-size:13px;font-weight:600;color:#9A948E;letter-spacing:.09em">EARLYGO · DESIGN SYSTEM</span>
+      <span style="font-size:33px;font-weight:600;color:#1A1716;letter-spacing:-.026em">One system, four roles</span>
+    </span>
+    <span style="max-width:470px;font-size:14px;font-weight:400;color:#6B6763;line-height:1.65">Rider, driver, operator and manager all use the same surfaces, spacing and components. Only the accent changes, so a person always knows which app they are in without reading a word.</span>
+  </div>
+
+  <div style="flex-grow:1;display:grid;grid-template-columns:400px 1fr 1fr;gap:22px;align-items:start;min-height:0">
+
+    <div style="display:flex;flex-direction:column;gap:22px">
+
+      <div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:18px;box-shadow:0 1px 2px rgba(26,23,22,.04),0 8px 22px rgba(26,23,22,.05)">
+        <span style="font-size:12.5px;font-weight:600;color:#9A948E;letter-spacing:.08em">THE FOUR ACCENTS</span>
+
+        <div style="display:flex;align-items:center;gap:14px">
+          <span aria-hidden="true" style="width:46px;height:46px;border-radius:14px;background:#1C4E8C;flex-shrink:0"></span>
+          <span style="flex-grow:1;display:flex;flex-direction:column;gap:3px">
+            <span style="font-size:14.5px;font-weight:600;color:#1A1716">Rider</span>
+            <span style="font-size:12px;font-weight:400;color:#6B6763">Book, track, travel</span>
+          </span>
+          <span style="font-size:11.5px;font-weight:500;color:#9A948E;font-family:ui-monospace,Menlo,monospace">741527</span>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:14px">
+          <span aria-hidden="true" style="width:46px;height:46px;border-radius:14px;background:#2A5E8C;flex-shrink:0"></span>
+          <span style="flex-grow:1;display:flex;flex-direction:column;gap:3px">
+            <span style="font-size:14.5px;font-weight:600;color:#1A1716">Driver</span>
+            <span style="font-size:12px;font-weight:400;color:#6B6763">Drive, scan, report</span>
+          </span>
+          <span style="font-size:11.5px;font-weight:500;color:#9A948E;font-family:ui-monospace,Menlo,monospace">2A5E8C</span>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:14px">
+          <span aria-hidden="true" style="width:46px;height:46px;border-radius:14px;background:#A8600A;flex-shrink:0"></span>
+          <span style="flex-grow:1;display:flex;flex-direction:column;gap:3px">
+            <span style="font-size:14.5px;font-weight:600;color:#1A1716">Operator</span>
+            <span style="font-size:12px;font-weight:400;color:#6B6763">Watch, fix, dispatch</span>
+          </span>
+          <span style="font-size:11.5px;font-weight:500;color:#9A948E;font-family:ui-monospace,Menlo,monospace">A8600A</span>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:14px">
+          <span aria-hidden="true" style="width:46px;height:46px;border-radius:14px;background:#1D6340;flex-shrink:0"></span>
+          <span style="flex-grow:1;display:flex;flex-direction:column;gap:3px">
+            <span style="font-size:14.5px;font-weight:600;color:#1A1716">Manager</span>
+            <span style="font-size:12px;font-weight:400;color:#6B6763">Numbers and reports</span>
+          </span>
+          <span style="font-size:11.5px;font-weight:500;color:#9A948E;font-family:ui-monospace,Menlo,monospace">1D6340</span>
+        </div>
+      </div>
+
+      <div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:17px;box-shadow:0 1px 2px rgba(26,23,22,.04),0 8px 22px rgba(26,23,22,.05)">
+        <span style="font-size:12.5px;font-weight:600;color:#9A948E;letter-spacing:.08em">SURFACES AND INK</span>
+        <div style="display:flex;gap:9px">
+          <span aria-hidden="true" style="flex:1;height:54px;border-radius:12px;background:#F1F4F9;border:1px solid #ECE8E3"></span>
+          <span aria-hidden="true" style="flex:1;height:54px;border-radius:12px;background:#FFFFFF;border:1px solid #ECE8E3"></span>
+          <span aria-hidden="true" style="flex:1;height:54px;border-radius:12px;background:#ECE8E3"></span>
+          <span aria-hidden="true" style="flex:1;height:54px;border-radius:12px;background:#D9D3CC"></span>
+        </div>
+        <div style="display:flex;gap:9px">
+          <span style="flex:1;font-size:10.5px;font-weight:500;color:#6B6763">page</span>
+          <span style="flex:1;font-size:10.5px;font-weight:500;color:#6B6763">card</span>
+          <span style="flex:1;font-size:10.5px;font-weight:500;color:#6B6763">hairline</span>
+          <span style="flex:1;font-size:10.5px;font-weight:500;color:#6B6763">border</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:11px;padding-top:6px">
+          <span style="display:flex;align-items:center;gap:13px"><span aria-hidden="true" style="width:30px;height:30px;border-radius:9px;background:#1A1716"></span><span style="font-size:13.5px;font-weight:500;color:#1A1716">Headings and numbers</span></span>
+          <span style="display:flex;align-items:center;gap:13px"><span aria-hidden="true" style="width:30px;height:30px;border-radius:9px;background:#6B6763"></span><span style="font-size:13.5px;font-weight:400;color:#6B6763">Supporting sentences</span></span>
+          <span style="display:flex;align-items:center;gap:13px"><span aria-hidden="true" style="width:30px;height:30px;border-radius:9px;background:#9A948E"></span><span style="font-size:13.5px;font-weight:400;color:#9A948E">Labels and captions</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:22px">
+
+      <div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:17px;box-shadow:0 1px 2px rgba(26,23,22,.04),0 8px 22px rgba(26,23,22,.05)">
+        <span style="font-size:12.5px;font-weight:600;color:#9A948E;letter-spacing:.08em">THE NUMBER TILE</span>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:11px">
+          <div style="background:#E9F1FA;border-radius:16px;padding:15px;display:flex;flex-direction:column;gap:6px;position:relative">
+            <span aria-hidden="true" style="position:absolute;top:13px;right:13px;width:30px;height:30px;border-radius:10px;background:#FFFFFF;display:flex;align-items:center;justify-content:center;color:#1C4E8C">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="12" rx="3"></rect><path d="M4 10h16"></path><circle cx="8" cy="19" r="1.5"></circle><circle cx="16" cy="19" r="1.5"></circle></svg>
+            </span>
+            <span style="font-size:24px;font-weight:700;color:#1A1716;letter-spacing:-.022em">124</span>
+            <span style="font-size:12px;font-weight:400;color:#6B6763">Trips today</span>
+          </div>
+          <div style="background:#E8F0F7;border-radius:16px;padding:15px;display:flex;flex-direction:column;gap:6px;position:relative">
+            <span aria-hidden="true" style="position:absolute;top:13px;right:13px;width:30px;height:30px;border-radius:10px;background:#FFFFFF;display:flex;align-items:center;justify-content:center;color:#2A5E8C">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3.5v3M16 3.5v3"></path></svg>
+            </span>
+            <span style="font-size:24px;font-weight:700;color:#1A1716;letter-spacing:-.022em">86</span>
+            <span style="font-size:12px;font-weight:400;color:#6B6763">Passes running</span>
+          </div>
+          <div style="background:#EAF2EE;border-radius:16px;padding:15px;display:flex;flex-direction:column;gap:6px;position:relative">
+            <span aria-hidden="true" style="position:absolute;top:13px;right:13px;width:30px;height:30px;border-radius:10px;background:#FFFFFF;display:flex;align-items:center;justify-content:center;color:#1D6340">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="7" width="14" height="10" rx="2.5"></rect><path d="M16.5 10.5h3L21.5 14v3h-5z"></path><circle cx="7" cy="19" r="1.5"></circle><circle cx="17" cy="19" r="1.5"></circle></svg>
+            </span>
+            <span style="font-size:24px;font-weight:700;color:#1A1716;letter-spacing:-.022em">12</span>
+            <span style="font-size:12px;font-weight:400;color:#6B6763">Vehicles out</span>
+          </div>
+          <div style="background:#FBF1E3;border-radius:16px;padding:15px;display:flex;flex-direction:column;gap:6px;position:relative">
+            <span aria-hidden="true" style="position:absolute;top:13px;right:13px;width:30px;height:30px;border-radius:10px;background:#FFFFFF;display:flex;align-items:center;justify-content:center;color:#A8600A">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="3.2"></circle><path d="M3 19c.7-3.1 3-4.8 6-4.8s5.3 1.7 6 4.8"></path><path d="M16.5 5.6a3.2 3.2 0 0 1 0 5M18.5 14.4c1.5.7 2.5 2.2 2.9 4.6"></path></svg>
+            </span>
+            <span style="font-size:24px;font-weight:700;color:#1A1716;letter-spacing:-.022em">248</span>
+            <span style="font-size:12px;font-weight:400;color:#6B6763">Riders moved</span>
+          </div>
+        </div>
+        <span style="font-size:12px;font-weight:400;color:#6B6763;line-height:1.6">The tint tells you the subject, never the health of the number. Nothing is red because it is bad.</span>
+      </div>
+
+      <div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:17px;box-shadow:0 1px 2px rgba(26,23,22,.04),0 8px 22px rgba(26,23,22,.05)">
+        <span style="font-size:12.5px;font-weight:600;color:#9A948E;letter-spacing:.08em">STATUS, IN WORDS</span>
+        <div style="display:flex;flex-wrap:wrap;gap:9px">
+          <span style="font-size:12px;font-weight:600;color:#1D6340;background:#EAF2EE;border-radius:999px;padding:7px 13px">Seat confirmed</span>
+          <span style="font-size:12px;font-weight:600;color:#1D6340;background:#EAF2EE;border-radius:999px;padding:7px 13px">Done</span>
+          <span style="font-size:12px;font-weight:600;color:#2A5E8C;background:#E8F0F7;border-radius:999px;padding:7px 13px">Running</span>
+          <span style="font-size:12px;font-weight:600;color:#8A5008;background:#FBF1E3;border-radius:999px;padding:7px 13px">Only 3 seats left</span>
+          <span style="font-size:12px;font-weight:600;color:#1C4E8C;background:#E9F1FA;border-radius:999px;padding:7px 13px">Stopped</span>
+          <span style="font-size:12px;font-weight:500;color:#6B6763;background:#F1F4F9;border-radius:999px;padding:7px 13px">Later</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:11px;padding-top:4px">
+          <span style="display:flex;align-items:center;gap:11px">
+            <span aria-hidden="true" style="flex-grow:1;height:7px;border-radius:999px;background:#F1F4F9;display:block;overflow:hidden"><span style="display:block;width:92%;height:100%;border-radius:999px;background:#1D6340"></span></span>
+            <span style="flex-shrink:0;width:40px;text-align:right;font-size:12.5px;font-weight:700;color:#1A1716">92%</span>
+          </span>
+          <span style="display:flex;align-items:center;gap:11px">
+            <span aria-hidden="true" style="flex-grow:1;height:7px;border-radius:999px;background:#F1F4F9;display:block;overflow:hidden"><span style="display:block;width:65%;height:100%;border-radius:999px;background:#5E8FC6"></span></span>
+            <span style="flex-shrink:0;width:40px;text-align:right;font-size:12.5px;font-weight:700;color:#1A1716">65%</span>
+          </span>
+          <span style="display:flex;align-items:center;gap:11px">
+            <span aria-hidden="true" style="flex-grow:1;height:7px;border-radius:999px;background:#F1F4F9;display:block;overflow:hidden"><span style="display:block;width:48%;height:100%;border-radius:999px;background:#A8600A"></span></span>
+            <span style="flex-shrink:0;width:40px;text-align:right;font-size:12.5px;font-weight:700;color:#1A1716">48%</span>
+          </span>
+        </div>
+        <span style="font-size:12px;font-weight:400;color:#6B6763;line-height:1.6">Every pill carries its own words, so the colour is the second way of saying it, never the only way.</span>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:22px">
+
+      <div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:16px;box-shadow:0 1px 2px rgba(26,23,22,.04),0 8px 22px rgba(26,23,22,.05)">
+        <span style="font-size:12.5px;font-weight:600;color:#9A948E;letter-spacing:.08em">TYPE</span>
+        <span style="font-size:24px;font-weight:700;color:#1A1716;letter-spacing:-.022em">2,846 — the number</span>
+        <span style="font-size:17px;font-weight:600;color:#1A1716;letter-spacing:-.016em">Screen title, 17 semibold</span>
+        <span style="font-size:14.5px;font-weight:600;color:#1A1716">Row heading, 14.5 semibold</span>
+        <span style="font-size:13.5px;font-weight:400;color:#6B6763;line-height:1.6">Body copy sits at 13.5 regular and never runs past about sixty characters a line.</span>
+        <span style="font-size:11.5px;font-weight:600;color:#9A948E;letter-spacing:.06em">SECTION LABEL, 11.5 CAPS</span>
+      </div>
+
+      <div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:16px;box-shadow:0 1px 2px rgba(26,23,22,.04),0 8px 22px rgba(26,23,22,.05)">
+        <span style="font-size:12.5px;font-weight:600;color:#9A948E;letter-spacing:.08em">THE WAY IN</span>
+        <div style="display:flex;gap:10px">
+          <span style="flex:1;background:#E9F1FA;border-radius:16px;padding:14px 10px;display:flex;flex-direction:column;align-items:center;gap:9px">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="12" rx="3"></rect><path d="M4 10h16"></path><circle cx="8" cy="19" r="1.6"></circle><circle cx="16" cy="19" r="1.6"></circle></svg>
+            <span style="font-size:11.5px;font-weight:500;color:#1A1716;text-align:center;line-height:1.3">Book a seat</span>
+          </span>
+          <span style="flex:1;background:#E8F0F7;border-radius:16px;padding:14px 10px;display:flex;flex-direction:column;align-items:center;gap:9px">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2A5E8C" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"></rect><path d="M3.5 10h17M8 3.5v3M16 3.5v3"></path></svg>
+            <span style="font-size:11.5px;font-weight:500;color:#1A1716;text-align:center;line-height:1.3">Monthly pass</span>
+          </span>
+          <span style="flex:1;background:#EAF2EE;border-radius:16px;padding:14px 10px;display:flex;flex-direction:column;align-items:center;gap:9px">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1D6340" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.2V12l3.2 2"></path></svg>
+            <span style="font-size:11.5px;font-weight:500;color:#1A1716;text-align:center;line-height:1.3">Weekly pass</span>
+          </span>
+          <span style="flex:1;background:#FBF1E3;border-radius:16px;padding:14px 10px;display:flex;flex-direction:column;align-items:center;gap:9px">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#A8600A" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"></path><circle cx="12" cy="10" r="2.6"></circle></svg>
+            <span style="font-size:11.5px;font-weight:500;color:#1A1716;text-align:center;line-height:1.3">Saved stops</span>
+          </span>
+        </div>
+        <span style="font-size:12px;font-weight:400;color:#6B6763;line-height:1.6">Picture above, words below. Four is the most that fit before the words start breaking.</span>
+      </div>
+
+      <div style="background:#FFFFFF;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:16px;box-shadow:0 1px 2px rgba(26,23,22,.04),0 8px 22px rgba(26,23,22,.05)">
+        <span style="font-size:12.5px;font-weight:600;color:#9A948E;letter-spacing:.08em">THE BAR ALONG THE BOTTOM</span>
+        <div style="background:#F1F4F9;border-radius:16px;padding:12px 8px;display:flex">
+          <span style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:10.5px;font-weight:600;color:#1C4E8C">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z"></path></svg>Home</span>
+          <span style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:10.5px;font-weight:500;color:#9A948E">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="4" y="4" width="16" height="12" rx="3"></rect><path d="M4 10h16"></path><circle cx="8" cy="19" r="1.5"></circle><circle cx="16" cy="19" r="1.5"></circle></svg>My rides</span>
+          <span style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:10.5px;font-weight:500;color:#9A948E">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="3"></rect><path d="M8 6v12"></path></svg>Passes</span>
+          <span style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:10.5px;font-weight:500;color:#9A948E">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12.5" rx="3"></rect><path d="M16 12.2h1.5"></path></svg>Wallet</span>
+          <span style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:10.5px;font-weight:500;color:#9A948E">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="8.5" r="3.6"></circle><path d="M5 20c.9-3.6 3.6-5.5 7-5.5s6.1 1.9 7 5.5"></path></svg>Profile</span>
+        </div>
+        <span style="font-size:12px;font-weight:400;color:#6B6763;line-height:1.6">Same five places in every role, always labelled. The accent marks where you are.</span>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1400,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

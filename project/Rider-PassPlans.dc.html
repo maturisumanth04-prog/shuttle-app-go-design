@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Choose a pass</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <header style="padding:22px 20px 0;display:flex;align-items:center;gap:14px">
+    <a href="Rider-ShuttleHome.dc.html" aria-label="Back to shuttle home" style="width:40px;height:40px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716;flex-shrink:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+    <span style="font-size:17px;font-weight:600;color:#1A1716">Monthly pass</span>
+  </header>
+
+  <div style="flex-grow:1;padding:20px 20px 18px;display:flex;flex-direction:column;gap:14px">
+
+    <div style="display:flex;align-items:center;gap:12px;background:#EEF3FA;border-radius:16px;padding:13px 14px">
+      <span style="width:44px;height:44px;border-radius:12px;background:#FFFFFF;border:1px solid #EFE2CA;display:flex;align-items:center;justify-content:center;font-size:12.5px;font-weight:700;color:#1C4E8C;flex-shrink:0">R-12</span>
+      <span style="display:flex;flex-direction:column;gap:3px;flex-grow:1">
+        <span style="font-size:14.5px;font-weight:600;color:#1A1716">Kukatpally → Gachibowli DLF</span>
+        <span style="font-size:12px;color:#76726F">Weekdays · morning and evening</span>
+      </span>
+      <a href="Rider-ShuttleRoutes.dc.html" style="font-size:12.5px;font-weight:600;color:#1C4E8C">Change</a>
+    </div>
+
+    <h1 style="margin:0;font-size:23px;font-weight:700;color:#1A1716;letter-spacing:-.024em;line-height:1.2">Hold the same seat,<br>every working day</h1>
+
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <sc-for list="{{plans}}" as="p">
+        <button type="button" onClick="{{p.pick}}" aria-pressed="{{p.pressed}}" style="{{p.card}}">
+          <span style="display:flex;align-items:center;gap:12px;width:100%">
+            <span style="flex-grow:1;text-align:left;display:flex;flex-direction:column;gap:3px">
+              <span style="font-size:16px;font-weight:700;color:#1A1716">{{p.name}}</span>
+              <span style="font-size:12.5px;color:#76726F">{{p.detail}}</span>
+            </span>
+            <span style="display:flex;flex-direction:column;align-items:flex-end;gap:2px">
+              <span style="font-size:19px;font-weight:700;color:#1A1716">{{p.price}}</span>
+              <span style="font-size:11.5px;color:#76726F">{{p.perDay}}</span>
+            </span>
+            <span style="{{p.radio}}"><span style="{{p.dot}}"></span></span>
+          </span>
+          <span style="{{p.tagStyle}}">{{p.tag}}</span>
+        </button>
+      </sc-for>
+    </div>
+
+    <div style="background:#EEF3FA;border-radius:16px;padding:13px 14px;display:flex;flex-direction:column;gap:9px">
+      <span style="font-size:13px;font-weight:700;color:#1A1716">What a pass gets you</span>
+      <span style="display:flex;align-items:center;gap:9px;font-size:12.5px;color:#4A4644"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A5E8C" stroke-width="2.4" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Your seat held until 5 minutes before departure</span>
+      <span style="display:flex;align-items:center;gap:9px;font-size:12.5px;color:#4A4644"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A5E8C" stroke-width="2.4" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Pause up to 4 days and get them back</span>
+      <span style="display:flex;align-items:center;gap:9px;font-size:12.5px;color:#4A4644"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A5E8C" stroke-width="2.4" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>One QR to board, morning and evening</span>
+    </div>
+
+    <div style="margin-top:auto;display:flex;flex-direction:column;gap:11px">
+      <div style="display:flex;align-items:center;gap:10px">
+        <span style="font-size:13px;color:#76726F">{{summary}}</span>
+        <span style="margin-left:auto;font-size:21px;font-weight:700;color:#1A1716">{{total}}</span>
+      </div>
+      <a href="Rider-Payment.dc.html" style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:15px;background:#1C4E8C;color:#FFFFFF;font-size:16px;font-weight:600">Continue to payment</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { picked: 'monthly' };
+  }
+  renderVals() {
+    var self = this;
+    var data = [
+      { id:'weekly', name:'Weekly', detail:'5 working days, both ways', price:'₹850', perDay:'₹85 a day', tag:'Try it for a week' },
+      { id:'monthly', name:'Monthly', detail:'22 working days, both ways', price:'₹3,000', perDay:'₹68 a day', tag:'Most riders pick this' },
+      { id:'quarterly', name:'Quarterly', detail:'3 months, both ways', price:'₹8,400', perDay:'₹64 a day', tag:'Best value · save ₹600' }
+    ];
+    var plans = data.map(function (p) {
+      var on = p.id === self.state.picked;
+      return {
+        name: p.name, detail: p.detail, price: p.price, perDay: p.perDay, tag: p.tag,
+        pressed: on ? 'true' : 'false',
+        card: 'font:inherit;width:100%;display:flex;flex-direction:column;gap:7px;padding:15px;border-radius:16px;cursor:pointer;'
+          + (on ? 'background:#FFFFFF;border:2px solid #1C4E8C' : 'background:#EEF3FA;border:2px solid #EEF3FA'),
+        radio: 'width:24px;height:24px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;'
+          + (on ? 'background:#1C4E8C;border:0' : 'background:#FFFFFF;border:2px solid #A9C2E0'),
+        dot: on ? 'width:8px;height:8px;border-radius:50%;background:#FFFFFF' : 'display:none',
+        tagStyle: 'text-align:left;font-size:12.5px;font-weight:600;' + (on ? 'color:#2A5E8C' : 'color:#8C8784'),
+        pick: function () { self.setState({ picked: p.id }); }
+      };
+    });
+    var active = data.filter(function (p) { return p.id === self.state.picked; })[0];
+    return { plans: plans, total: active.price, summary: active.name + ' pass · Route R-12' };
+  }
+}
+</script>
+</body>
+</html>

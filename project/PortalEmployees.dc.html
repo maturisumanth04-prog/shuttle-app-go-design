@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Employees and bulk import</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em;background:#FFFFFF}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="display:flex;flex-wrap:wrap;min-height:1024px;background:#FFFFFF">
+
+  <aside style="width:248px;flex-shrink:0;background:#1A1716;padding:26px 16px;display:flex;flex-direction:column;gap:5px">
+    <svg viewBox="0 0 150 34" role="img" aria-label="EarlyGo" style="width:150px;height:auto;margin:4px 6px 10px"><text x="0" y="25" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="27" letter-spacing="-1.2"><tspan fill="#FFFFFF">Early</tspan><tspan fill="#FFFFFF">Go</tspan></text><circle cx="139" cy="9" r="3.4" fill="#9FB8D8"></circle></svg>
+    <span style="font-size:10.5px;letter-spacing:.14em;color:#8C94A1;font-weight:600;padding:8px 10px">CORPORATE PORTAL</span>
+    <a href="PortalDashboard.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"></rect><rect x="13" y="3" width="8" height="5" rx="1.5"></rect><rect x="13" y="10" width="8" height="11" rx="1.5"></rect><rect x="3" y="13" width="8" height="8" rx="1.5"></rect></svg>Dashboard</a>
+    <a href="PortalEmployees.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;background:#2A5FA0;color:#FFFFFF;font-size:13.5px;font-weight:600"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3 19c0-3 2.7-5 6-5s6 2 6 5"></path><path d="M16 8.5a3 3 0 0 1 0 5"></path></svg>Employees</a>
+    <a href="PortalShifts.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"></rect><path d="M4 10h16M9 3v4M15 3v4"></path></svg>Departments &amp; shifts</a>
+    <a href="PortalRoutes.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 16V6h14v10"></path><path d="M4 16h16v3H4z"></path></svg>Routes &amp; trips</a>
+    <a href="PortalApprovals.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="m9 13 2 2 4-4"></path></svg>Approvals</a>
+    <a href="PortalReports.dc.html" style="display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:12px;color:#CDD3DC;font-size:13.5px;font-weight:500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19V9M12 19V5M19 19v-7"></path></svg>Reports</a>
+  </aside>
+
+  <main style="flex:999 1 580px;min-width:0;padding:26px 32px 32px;display:flex;flex-direction:column;gap:20px">
+
+    <div style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px;padding-bottom:18px;border-bottom:1px solid #D5E0EF">
+      <div style="flex-grow:1;min-width:240px">
+        <h1 style="margin:0;font-size:26px;font-weight:700;letter-spacing:-.022em;color:#1A1716">Employees</h1>
+        <p style="margin:7px 0 0;font-size:13.5px;color:#76726F">840 registered · 612 travelling this week</p>
+      </div>
+      <button type="button" style="font:inherit;display:flex;align-items:center;gap:8px;height:46px;padding:0 18px;border-radius:12px;border:0;background:#E9F0F9;color:#1A1716;font-size:13.5px;font-weight:600;cursor:pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="1.9" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"></path><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"></path></svg>Bulk import</button>
+      <button type="button" style="font:inherit;display:flex;align-items:center;gap:8px;height:46px;padding:0 20px;border-radius:12px;border:0;background:#1C4E8C;color:#FFFFFF;font-size:13.5px;font-weight:600;cursor:pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>Add employee</button>
+    </div>
+
+    <div style="border:1px dashed #D9A7B5;border-radius:20px;padding:18px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;background:#F4F8FC">
+      <span style="width:46px;height:46px;border-radius:12px;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h9l5 5v13H5z"></path><path d="M14 3v5h5"></path><path d="M9 13h6M9 17h6"></path></svg></span>
+      <div style="flex:999 1 280px;min-width:0;display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:14.5px;font-weight:600;color:#1A1716">Import employees from Excel or CSV</span>
+        <span style="font-size:12.5px;color:#76726F;line-height:1.5">Download the EarlyGo format, fill in employee ID, department, zone and shift, then upload. Rows with errors come back highlighted.</span>
+      </div>
+      <a href="#template" style="height:42px;display:flex;align-items:center;padding:0 15px;border-radius:10px;border:1px solid #D5E0EF;background:#FFFFFF;font-size:13px;font-weight:600;color:#1A1716">Download format</a>
+      <a href="#upload" style="height:42px;display:flex;align-items:center;padding:0 16px;border-radius:10px;background:#1C4E8C;color:#FFFFFF;font-size:13px;font-weight:600">Upload file</a>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+      <label for="emp-q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search employees</label>
+      <input id="emp-q" type="search" placeholder="Search by name or employee ID" style="font:inherit;flex:999 1 260px;min-width:0;height:42px;border:1px solid #D5E0EF;border-radius:13px;padding:0 13px;font-size:13px;color:#1A1716">
+      <span style="font-size:12.5px;font-weight:600;color:#FFFFFF;background:#1C4E8C;border-radius:999px;padding:10px 15px">All</span>
+      <span style="font-size:12.5px;font-weight:500;color:#76726F;border:1px solid #D5E0EF;border-radius:999px;padding:10px 15px">Engineering</span>
+      <span style="font-size:12.5px;font-weight:500;color:#76726F;border:1px solid #D5E0EF;border-radius:999px;padding:10px 15px">Support</span>
+      <span style="font-size:12.5px;font-weight:500;color:#76726F;border:1px solid #D5E0EF;border-radius:999px;padding:10px 15px">Unmapped zone</span>
+    </div>
+
+    <div style="border:1px solid #D5E0EF;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px">
+      <div style="overflow-x:auto">
+        <table style="width:100%;border-collapse:collapse;min-width:700px">
+          <thead>
+            <tr style="text-align:left">
+              <th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">Employee</th>
+              <th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">ID</th>
+              <th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">Department</th>
+              <th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">Zone</th>
+              <th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">Shift</th>
+              <th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px">Transport</th>
+              <th style="font-size:11.5px;color:#76726F;font-weight:600;padding:0 0 12px"></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-top:1px solid #E3EAF4"><td style="padding:13px 0;font-size:13px;font-weight:600;color:#1A1716">Prudhvi Reddy</td><td style="padding:13px 0;font-size:13px;color:#4A4644">INT-20486</td><td style="padding:13px 0;font-size:13px;color:#4A4644">Engineering</td><td style="padding:13px 0;font-size:13px;color:#4A4644">Zone 4 · KPHB</td><td style="padding:13px 0;font-size:13px;color:#4A4644">Morning</td><td style="padding:13px 0"><span style="font-size:11.5px;font-weight:600;color:#157F3F;background:#E7F5EC;border-radius:999px;padding:5px 10px">Active</span></td><td style="padding:13px 0;text-align:right"><a href="#edit" style="font-size:12.5px;font-weight:600">Edit</a></td></tr>
+            <tr style="border-top:1px solid #E3EAF4"><td style="padding:13px 0;font-size:13px;font-weight:600;color:#1A1716">Anitha Devi</td><td style="padding:13px 0;font-size:13px;color:#4A4644">INT-20512</td><td style="padding:13px 0;font-size:13px;color:#4A4644">Support</td><td style="padding:13px 0;font-size:13px;color:#4A4644">Zone 2 · Miyapur</td><td style="padding:13px 0;font-size:13px;color:#4A4644">Night</td><td style="padding:13px 0"><span style="font-size:11.5px;font-weight:600;color:#157F3F;background:#E7F5EC;border-radius:999px;padding:5px 10px">Active</span></td><td style="padding:13px 0;text-align:right"><a href="#edit" style="font-size:12.5px;font-weight:600">Edit</a></td></tr>
+            <tr style="border-top:1px solid #E3EAF4"><td style="padding:13px 0;font-size:13px;font-weight:600;color:#1A1716">Harish Varma</td><td style="padding:13px 0;font-size:13px;color:#4A4644">INT-20588</td><td style="padding:13px 0;font-size:13px;color:#4A4644">Finance</td><td style="padding:13px 0;font-size:13px;color:#C77A14;font-weight:600">Not mapped</td><td style="padding:13px 0;font-size:13px;color:#4A4644">Morning</td><td style="padding:13px 0"><span style="font-size:11.5px;font-weight:600;color:#C77A14;background:#FDF0E3;border-radius:999px;padding:5px 10px">Pending</span></td><td style="padding:13px 0;text-align:right"><a href="#map" style="font-size:12.5px;font-weight:600">Map zone</a></td></tr>
+            <tr style="border-top:1px solid #E3EAF4"><td style="padding:13px 0;font-size:13px;font-weight:600;color:#1A1716">Sandeep Reddy</td><td style="padding:13px 0;font-size:13px;color:#4A4644">INT-20601</td><td style="padding:13px 0;font-size:13px;color:#4A4644">Engineering</td><td style="padding:13px 0;font-size:13px;color:#4A4644">Zone 4 · KPHB</td><td style="padding:13px 0;font-size:13px;color:#4A4644">Evening</td><td style="padding:13px 0"><span style="font-size:11.5px;font-weight:600;color:#157F3F;background:#E7F5EC;border-radius:999px;padding:5px 10px">Active</span></td><td style="padding:13px 0;text-align:right"><a href="#edit" style="font-size:12.5px;font-weight:600">Edit</a></td></tr>
+            <tr style="border-top:1px solid #E3EAF4"><td style="padding:13px 0;font-size:13px;font-weight:600;color:#1A1716">Pooja Sharma</td><td style="padding:13px 0;font-size:13px;color:#4A4644">INT-20644</td><td style="padding:13px 0;font-size:13px;color:#4A4644">Design</td><td style="padding:13px 0;font-size:13px;color:#4A4644">Zone 7 · Kompally</td><td style="padding:13px 0;font-size:13px;color:#4A4644">Morning</td><td style="padding:13px 0"><span style="font-size:11.5px;font-weight:600;color:#76726F;background:#E9F0F9;border-radius:999px;padding:5px 10px">On leave</span></td><td style="padding:13px 0;text-align:right"><a href="#edit" style="font-size:12.5px;font-weight:600">Edit</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;border-top:1px solid #E3EAF4;padding-top:14px">
+        <span style="font-size:12.5px;color:#76726F;flex-grow:1">Showing 5 of 840 employees</span>
+        <button type="button" style="font:inherit;min-height:38px;border:1px solid #D5E0EF;border-radius:9px;background:#FFFFFF;color:#4A4644;font-size:12.5px;padding:0 13px;cursor:pointer">Previous</button>
+        <button type="button" style="font:inherit;min-height:38px;border:1px solid #D5E0EF;border-radius:9px;background:#FFFFFF;color:#4A4644;font-size:12.5px;padding:0 13px;cursor:pointer">Next</button>
+      </div>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1024}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

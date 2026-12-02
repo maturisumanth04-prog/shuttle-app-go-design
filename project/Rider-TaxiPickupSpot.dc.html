@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Confirm the pickup spot</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}
+.ph{width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column;overflow:hidden}
+.sb{height:44px;display:flex;align-items:flex-end;padding:0 20px 2px;font-size:12px;font-weight:600;color:#121212;flex-shrink:0}
+.hd{padding:6px 20px 14px;display:flex;align-items:center;gap:13px;flex-shrink:0}
+.bk{width:42px;height:42px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#121212;flex-shrink:0}
+.h1{font-size:25px;font-weight:700;color:#121212;letter-spacing:-.026em;line-height:1.2}
+.h2{font-size:18px;font-weight:700;color:#121212;letter-spacing:-.018em}
+.bd{flex-grow:1;overflow:hidden;padding:0 20px 20px;display:flex;flex-direction:column;gap:12px}
+.sub{font-size:14px;font-weight:400;color:#6E6A66;line-height:1.55}
+.card{background:#FFFFFF;border:1px solid #D5E0EF;border-radius:16px;padding:15px 16px}
+.cream{background:#EEF3FA;border-radius:16px;padding:15px 16px}
+.row{display:flex;align-items:center;gap:13px}
+.t1{font-size:15px;font-weight:700;color:#121212}
+.t2{font-size:12.5px;font-weight:400;color:#6E6A66}
+.on{border:1.5px solid #1C4E8C;background:#FFFFFF}
+.ic{width:44px;height:44px;border-radius:13px;background:#E9F0F9;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.btn{height:56px;border-radius:14px;background:#1C4E8C;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700;flex-shrink:0}
+.btn2{height:56px;border-radius:14px;background:#FFFFFF;border:1.5px solid #B4CEEC;color:#1C4E8C;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700;flex-shrink:0}
+.lbl{font-size:12.5px;font-weight:700;color:#5E8FC6;letter-spacing:.09em;flex-shrink:0}
+.ring{width:22px;height:22px;border-radius:50%;border:1.5px solid #DCCCD1;flex-shrink:0}
+.ringOn{width:22px;height:22px;border-radius:50%;border:6.5px solid #1C4E8C;flex-shrink:0}
+.pill{min-height:30px;padding:0 12px;border-radius:999px;display:flex;align-items:center;font-size:12px;font-weight:700;flex-shrink:0}
+.foot{font-size:12px;color:#9A948E;text-align:center;flex-shrink:0}
+.dv{height:1px;background:#E3EAF4;flex-shrink:0}
+.map{flex-shrink:0;position:relative;background:#E9EDE8;overflow:hidden}
+.sheet{flex-grow:1;background:#FFFFFF;border-radius:22px 22px 0 0;margin-top:-22px;position:relative;padding:16px 20px 20px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.mbk{position:absolute;top:18px;left:18px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;box-shadow:0 2px 10px rgba(18,18,18,.18);display:flex;align-items:center;justify-content:center;color:#121212}
+.act{flex-grow:1;min-height:62px;border:1px solid #D5E0EF;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:11.5px;font-weight:700;color:#121212}
+.tab{flex-grow:1;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:10.5px;font-weight:600;color:#9A948E}
+</style>
+</helmet>
+
+<div class="ph">
+  <div class="map" style="height:430px">
+    <img src="/_blob/ec0002cbc3acc99bfb3e5b0f779ca980" alt="The pickup spot on the map" style="width:100%;height:100%;object-fit:cover;display:block">
+    <a href="Rider-TaxiPlan.dc.html" aria-label="Back" class="mbk"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"></path></svg></a>
+    <span aria-hidden="true" style="position:absolute;left:36px;right:36px;top:60px;bottom:90px;border:2px solid #3B6FD4;border-radius:10px;background:rgba(59,111,212,.10);transform:rotate(-4deg)"></span>
+    <span aria-hidden="true" style="position:absolute;left:50%;top:195px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center">
+      <span style="background:#121212;color:#FFFFFF;border-radius:12px;padding:11px 18px;font-size:16px;font-weight:700;white-space:nowrap">Gate 2</span>
+      <span style="width:2px;height:34px;background:#121212"></span>
+      <span style="width:15px;height:15px;border-radius:50%;background:#121212;border:3px solid #FFFFFF;box-shadow:0 1px 4px rgba(18,18,18,.4)"></span>
+    </span>
+    <span aria-hidden="true" style="position:absolute;left:118px;top:350px;width:22px;height:22px;border-radius:7px;background:#2F6BD8;border:4px solid #FFFFFF;box-shadow:0 0 0 6px rgba(47,107,216,.22)"></span>
+  </div>
+  <div class="sheet" style="gap:0;padding:0">
+    <div style="padding:20px 20px 16px;display:flex;align-items:center;gap:12px;flex-shrink:0">
+      <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:4px;text-align:center">
+        <span class="h1">Confirm the pickup spot</span>
+        <span class="t2" style="font-size:13.5px">KPHB Y junction, gate 2</span>
+      </span>
+      <a href="Rider-TaxiPlan.dc.html" aria-label="Search for a spot" style="flex-shrink:0;color:#121212"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="6.8"></circle><path d="m16 16 4 4"></path></svg></a>
+    </div>
+    <div class="dv"></div>
+    <div style="padding:16px 20px;display:flex;flex-direction:column;gap:11px;flex-shrink:0">
+      <div style="background:#FFFFFF;border:1.5px solid #1C4E8C;border-radius:14px;padding:16px;display:flex;align-items:center;gap:12px">
+        <span style="flex-grow:1;font-size:16px;font-weight:700;color:#121212">Gate 2</span>
+        <span class="pill" style="background:#E7F3EC;color:#1D6340">2 min walk</span>
+      </div>
+      <div style="background:#EEF3FA;border-radius:14px;padding:16px;display:flex;align-items:center;gap:12px">
+        <span style="flex-grow:1;font-size:16px;font-weight:600;color:#121212">Metro station exit A</span>
+        <span class="pill" style="background:#FFFFFF;color:#6E6A66;font-weight:600">4 min walk</span>
+      </div>
+      <div style="background:#EEF3FA;border-radius:14px;padding:16px;display:flex;align-items:center;gap:12px">
+        <span style="flex-grow:1;font-size:16px;font-weight:600;color:#121212">Bus bay, Y junction</span>
+        <span class="pill" style="background:#FFFFFF;color:#6E6A66;font-weight:600">3 min walk</span>
+      </div>
+    </div>
+    <div class="dv"></div>
+    <div style="margin-top:auto;padding:16px 20px 20px;flex-shrink:0">
+      <a href="Rider-TaxiChoose.dc.html" class="btn">Confirm pickup</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

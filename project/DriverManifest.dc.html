@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Today's schedule</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#12355F}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+  <header style="padding:20px 20px 0;display:flex;align-items:center;gap:12px;flex-shrink:0">
+    <a href="DriverHome.dc.html" aria-label="Back" style="width:40px;height:40px;margin-left:-8px;display:flex;align-items:center;color:#1A1716"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"></path></svg></a>
+    <h1 style="margin:0;flex-grow:1;font-size:19px;font-weight:700;color:#1A1716;letter-spacing:-.02em">Today's schedule</h1>
+  </header>
+
+  <div style="flex-grow:1;padding:16px 20px 16px;display:flex;flex-direction:column;overflow:hidden">
+    <p style="margin: 0; font-size: 14px; color: #767270; height: 26px">Monday, twentieth of October</p>
+
+    <div style="display:flex;padding:16px 0;border-top:1px solid #D5E0EF;border-bottom:1px solid #D5E0EF">
+      <span style="flex:1 1 0;border-right:1px solid #E3EAF4;display:flex;flex-direction:column;align-items:center;gap:4px"><span style="font-size:20px;font-weight:700;color:#1A1716;font-variant-numeric:tabular-nums;letter-spacing:-.02em">12</span><span style="font-size:11.5px;color:#767270">Trips</span></span>
+      <span style="flex:1 1 0;border-right:1px solid #E3EAF4;display:flex;flex-direction:column;align-items:center;gap:4px"><span style="font-size:20px;font-weight:700;color:#157F3F;font-variant-numeric:tabular-nums;letter-spacing:-.02em">8</span><span style="font-size:11.5px;color:#767270">Done</span></span>
+      <span style="flex:1 1 0;display:flex;flex-direction:column;align-items:center;gap:4px"><span style="font-size:20px;font-weight:700;color:#1C4E8C;font-variant-numeric:tabular-nums;letter-spacing:-.02em">4</span><span style="font-size:11.5px;color:#767270">To go</span></span>
+    </div>
+
+    <div style="display:flex;gap:8px;margin-top:16px">
+      <span style="font-size:13px;font-weight:600;color:#FFFFFF;background:#1A1716;border-radius:999px;padding:9px 15px">All</span>
+      <span style="font-size:13px;font-weight:600;color:#4A4644;border:1px solid #D5E0EF;border-radius:999px;padding:9px 15px">To go</span>
+      <span style="font-size:13px;font-weight:600;color:#4A4644;border:1px solid #D5E0EF;border-radius:999px;padding:9px 15px">Done</span>
+    </div>
+
+    <div style="display:flex;flex-direction:column;margin-top:12px;overflow:hidden">
+      <div style="padding:15px 0;border-top:1px solid #E3EAF4">
+        <div style="display:flex;align-items:flex-start;gap:16px">
+          <span style="width:62px;flex-shrink:0;display:flex;flex-direction:column;gap:3px">
+            <span style="font-size:20px;font-weight:700;color:#1A1716;font-variant-numeric:tabular-nums;letter-spacing:-.02em">09:30</span>
+            <span style="font-size:11.5px;color:#767270">Morning</span>
+          </span>
+          <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:5px">
+            <span style="font-size:14.5px;font-weight:600;color:#1A1716;line-height:1.35">KPHB main bus stop<br><span style="color:#767270;font-weight:400">to Campus gate two, Gachibowli</span></span>
+            <span style="font-size:12px;color:#767270">Starts in fifteen minutes</span>
+          </span>
+          <span style="flex-shrink:0;font-size:11.5px;font-weight:700;color:#1C4E8C;background:#E9F0F9;border-radius:999px;padding:5px 11px">Next</span>
+        </div><a href="DriverTrip.dc.html" style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:13px;background:#1C4E8C;color:#FFFFFF;font-size:15.5px;font-weight:700;margin-top:12px">Start this trip</a>
+      </div>
+      <div style="padding:15px 0;border-top:1px solid #E3EAF4">
+        <div style="display:flex;align-items:flex-start;gap:16px">
+          <span style="width:62px;flex-shrink:0;display:flex;flex-direction:column;gap:3px">
+            <span style="font-size:20px;font-weight:700;color:#1A1716;font-variant-numeric:tabular-nums;letter-spacing:-.02em">13:30</span>
+            <span style="font-size:11.5px;color:#767270">Afternoon</span>
+          </span>
+          <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:5px">
+            <span style="font-size:14.5px;font-weight:600;color:#1A1716;line-height:1.35">Campus gate two<br><span style="color:#767270;font-weight:400">to KPHB Colony</span></span>
+            <span style="font-size:12px;color:#767270">Eighteen seats, AC</span>
+          </span>
+          <span style="flex-shrink:0;font-size:11.5px;font-weight:700;color:#767270;background:#E9F0F9;border-radius:999px;padding:5px 11px">Later</span>
+        </div>
+      </div>
+      <div style="padding:15px 0;border-top:1px solid #E3EAF4">
+        <div style="display:flex;align-items:flex-start;gap:16px">
+          <span style="width:62px;flex-shrink:0;display:flex;flex-direction:column;gap:3px">
+            <span style="font-size:20px;font-weight:700;color:#1A1716;font-variant-numeric:tabular-nums;letter-spacing:-.02em">18:30</span>
+            <span style="font-size:11.5px;color:#767270">Evening</span>
+          </span>
+          <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:5px">
+            <span style="font-size:14.5px;font-weight:600;color:#1A1716;line-height:1.35">Campus gate two<br><span style="color:#767270;font-weight:400">to Miyapur depot</span></span>
+            <span style="font-size:12px;color:#767270">Last drop of the day</span>
+          </span>
+          <span style="flex-shrink:0;font-size:11.5px;font-weight:700;color:#767270;background:#E9F0F9;border-radius:999px;padding:5px 11px">Later</span>
+        </div>
+      </div>
+      <div style="padding:15px 0;border-top:1px solid #E3EAF4">
+        <div style="display:flex;align-items:flex-start;gap:16px">
+          <span style="width:62px;flex-shrink:0;display:flex;flex-direction:column;gap:3px">
+            <span style="font-size:20px;font-weight:700;color:#1A1716;font-variant-numeric:tabular-nums;letter-spacing:-.02em">07:30</span>
+            <span style="font-size:11.5px;color:#767270">Morning</span>
+          </span>
+          <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:5px">
+            <span style="font-size:14.5px;font-weight:600;color:#1A1716;line-height:1.35">KPHB main bus stop<br><span style="color:#767270;font-weight:400">to Campus gate two</span></span>
+            <span style="font-size:12px;color:#767270">All eighteen seats boarded, closed 08:20</span>
+          </span>
+          <span style="flex-shrink:0;font-size:11.5px;font-weight:700;color:#157F3F;background:#E7F5EC;border-radius:999px;padding:5px 11px">Done</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

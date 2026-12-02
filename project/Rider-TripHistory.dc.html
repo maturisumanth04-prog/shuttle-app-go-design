@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trip history</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <header style="background:#FFFFFF;color:#1A1716;padding:24px 20px 14px;display:flex;flex-direction:column;gap:14px">
+    <h1 style="margin:0;font-size:22px;font-weight:700">Your trips</h1>
+    <div style="display:flex;gap:8px">
+      <span style="flex-grow:1;text-align:center;font-size:12.5px;font-weight:700;color:#FFFFFF;background:#1A1716;border-radius:999px;padding:10px 0">All</span>
+      <span style="flex-grow:1;text-align:center;font-size:12.5px;font-weight:700;color:#76726F;border:1px solid #D5E0EF;border-radius:999px;padding:10px 0">Shuttle</span>
+      <span style="flex-grow:1;text-align:center;font-size:12.5px;font-weight:700;color:#76726F;border:1px solid #D5E0EF;border-radius:999px;padding:10px 0">Taxi</span>
+      <span style="flex-grow:1;text-align:center;font-size:12.5px;font-weight:700;color:#76726F;border:1px solid #D5E0EF;border-radius:999px;padding:10px 0">Office</span>
+    </div>
+  </header>
+
+  <div style="flex-grow:1;padding:18px 20px;display:flex;flex-direction:column;gap:12px;overflow:hidden">
+
+    <div style="display:flex;align-items:center;justify-content:space-between">
+      <h2 style="margin:0;font-size:17px;font-weight:700;color:#1A1716">Upcoming</h2>
+      <a href="#manage" style="font-size:12.5px;font-weight:700">Manage</a>
+    </div>
+
+    <div style="background:#FFFFFF;border:1.5px solid #1C4E8C;border-radius:18px;padding:15px;display:flex;align-items:center;gap:12px">
+      <span style="width:42px;height:42px;border-radius:13px;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 16V6h16v10"></path><path d="M3 16h18v3H3z"></path><circle cx="7.5" cy="19.5" r="1.5"></circle><circle cx="16.5" cy="19.5" r="1.5"></circle></svg></span>
+      <span style="flex-grow:1;display:flex;flex-direction:column;gap:3px">
+        <span style="font-size:14.5px;font-weight:700;color:#1A1716">Kukatpally → DLF Gate 2</span>
+        <span style="font-size:12.5px;color:#76726F">Today 08:40 · seat A2</span>
+      </span>
+      <a href="Rider-LiveTracking.dc.html" style="font-size:12.5px;font-weight:700;white-space:nowrap">Track</a>
+    </div>
+
+    <h2 style="margin:6px 0 0;font-size:17px;font-weight:700;color:#1A1716">Completed</h2>
+
+    <a href="Rider-RateTrip.dc.html" style="background:#FFFFFF;border:1px solid #D5E0EF;border-radius:18px;padding:15px;display:flex;align-items:center;gap:12px;color:#1A1716">
+      <span style="width:42px;height:42px;border-radius:13px;background:#F4F8FC;display:flex;align-items:center;justify-content:center;color:#76726F"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 16V6h16v10"></path><path d="M3 16h18v3H3z"></path><circle cx="7.5" cy="19.5" r="1.5"></circle><circle cx="16.5" cy="19.5" r="1.5"></circle></svg></span>
+      <span style="flex-grow:1;display:flex;flex-direction:column;gap:3px">
+        <span style="font-size:14.5px;font-weight:700">DLF Gate 2 → Kukatpally</span>
+        <span style="font-size:12.5px;color:#76726F">Yesterday 18:20 · pass ride</span>
+      </span>
+      <span style="display:flex;flex-direction:column;align-items:flex-end;gap:3px">
+        <span style="font-size:12.5px;font-weight:700;color:#B4681A">Rate</span>
+        <span style="font-size:12.5px;color:#76726F">₹ 0</span>
+      </span>
+    </a>
+
+    <div style="background:#FFFFFF;border:1px solid #D5E0EF;border-radius:18px;padding:15px;display:flex;align-items:center;gap:12px">
+      <span style="width:42px;height:42px;border-radius:13px;background:#F4F8FC;display:flex;align-items:center;justify-content:center;color:#76726F"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 17v-4l2-5h10l2 5v4"></path><path d="M3 17h18v2H3z"></path></svg></span>
+      <span style="flex-grow:1;display:flex;flex-direction:column;gap:3px">
+        <span style="font-size:14.5px;font-weight:700;color:#1A1716">Jubilee Hills → Airport</span>
+        <span style="font-size:12.5px;color:#76726F">12 Oct · taxi · 4.9 given</span>
+      </span>
+      <span style="font-size:14px;font-weight:700;color:#1A1716">₹ 640</span>
+    </div>
+
+    <div style="background:#FFFFFF;border:1px solid #D5E0EF;border-radius:18px;padding:15px;display:flex;align-items:center;gap:12px">
+      <span style="width:42px;height:42px;border-radius:13px;background:#F4F8FC;display:flex;align-items:center;justify-content:center;color:#76726F"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect><path d="M9 20v-5h6v5"></path></svg></span>
+      <span style="flex-grow:1;display:flex;flex-direction:column;gap:3px">
+        <span style="font-size:14.5px;font-weight:700;color:#1A1716">KPHB → Intellectt Campus</span>
+        <span style="font-size:12.5px;color:#76726F">11 Oct · office shuttle</span>
+      </span>
+      <span style="font-size:12.5px;font-weight:700;color:#157F3F">Covered</span>
+    </div>
+
+    <div style="background:#FFFFFF;border:1px solid #D5E0EF;border-radius:18px;padding:15px;display:flex;align-items:center;gap:12px;opacity:.75">
+      <span style="width:42px;height:42px;border-radius:13px;background:#F4F8FC;display:flex;align-items:center;justify-content:center;color:#76726F"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></span>
+      <span style="flex-grow:1;display:flex;flex-direction:column;gap:3px">
+        <span style="font-size:14.5px;font-weight:700;color:#1A1716">Miyapur → Nanakramguda</span>
+        <span style="font-size:12.5px;color:#76726F">09 Oct · cancelled, refunded</span>
+      </span>
+      <span style="font-size:14px;font-weight:700;color:#157F3F">₹ 70</span>
+    </div>
+
+    <button type="button" style="font:inherit;margin-top:auto;min-height:48px;border-radius:12px;border:0;background:#E9F0F9;color:#1A1716;font-size:14px;font-weight:700;cursor:pointer">Download trip statement</button>
+  </div>
+
+  <nav style="padding:4px 14px 14px;background:#FFFFFF">
+    <div style="display:flex;gap:2px;background:#FFFFFF;border-radius:999px;padding:5px;box-shadow:0 5px 22px rgba(26,23,22,.15),0 0 0 1px rgba(26,23,22,.05)">
+      <a href="RideHome.dc.html" style="flex-grow:1;min-height:46px;border-radius:999px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10px;font-weight:500;color:#76726F"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"></path></svg>Home</a>
+      <a href="Rider-ShuttleRoutes.dc.html" style="flex-grow:1;min-height:46px;border-radius:999px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10px;font-weight:500;color:#76726F"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m3 7 6-3 6 3 6-3v13l-6 3-6-3-6 3z"></path><path d="M9 4v13M15 7v13"></path></svg>Routes</a>
+      <a href="Rider-MyTickets.dc.html" style="flex-grow:1;min-height:46px;border-radius:999px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10px;font-weight:500;color:#76726F"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"></rect><path d="M3 11h18M8 15h3"></path></svg>Tickets</a>
+      <a href="Rider-TripHistory.dc.html" aria-current="page" style="flex-grow:1;min-height:46px;border-radius:999px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10px;font-weight:700;color:#1C4E8C;background:#E9F0F9"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle><path d="M12 7.5V12l3 1.8"></path></svg>Trips</a>
+      <a href="Rider-ProfileSettings.dc.html" style="flex-grow:1;min-height:46px;border-radius:999px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10px;font-weight:500;color:#76726F"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="3.2"></circle><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"></path></svg>Profile</a>
+    </div>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

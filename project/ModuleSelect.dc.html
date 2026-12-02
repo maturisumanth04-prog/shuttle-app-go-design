@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Choose a service</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <header style="padding:22px 20px 0;display:flex;align-items:center;gap:12px">
+    <a href="UserType.dc.html" aria-label="Back to user type" style="width:40px;height:40px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716;flex-shrink:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m14 6-6 6 6 6"></path></svg></a>
+    <svg viewBox="0 0 150 34" role="img" aria-label="EarlyGo" style="width:104px;height:auto"><text x="0" y="25" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="27" letter-spacing="-1.2"><tspan fill="#1C4E8C">Early</tspan><tspan fill="#2A5FA0">Go</tspan></text><circle cx="139" cy="9" r="3.4" fill="#5E8FC6"></circle></svg>
+    <a href="LoginType.dc.html" style="margin-left:auto;display:flex;align-items:center;gap:7px;height:36px;padding:0 14px;border-radius:999px;background:#E9F0F9;font-size:12.5px;font-weight:600;color:#1A1716">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18"></path></svg>English
+    </a>
+  </header>
+
+  <div style="flex-grow:1;padding:22px 20px 20px;display:flex;flex-direction:column;gap:14px">
+
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <h1 style="margin:0;font-size:29px;font-weight:700;color:#1A1716;letter-spacing:-.028em;line-height:1.14">What do you<br>need today?</h1>
+      <p style="margin:0;font-size:14.5px;color:#76726F;line-height:1.5">Pick a service to get started. You can switch between them any time from the home screen.</p>
+    </div>
+
+    <a href="ShuttleMode.dc.html" style="display:flex;flex-direction:column;gap:11px;padding:16px;border-radius:18px;background:#EEF3FA;border:1.5px solid #EFE2CA;color:#1A1716">
+      <span style="display:flex;align-items:center;gap:12px">
+        <img src="/_blob/e78e0f8d4dc0b63b06fccd4a6d87612e" alt="" style="width:54px;height:54px;border-radius:14px;object-fit:cover;flex-shrink:0">
+        <span style="display:flex;flex-direction:column;gap:2px;flex-grow:1">
+          <span style="font-size:18px;font-weight:700;color:#1A1716">Shuttle booking</span>
+          <span style="font-size:13px;color:#76726F">A seat on a fixed route</span>
+        </span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="2.2" aria-hidden="true"><path d="m10 6 6 6-6 6"></path></svg>
+      </span>
+      <span style="font-size:13.5px;color:#4A4644;line-height:1.5">Public city routes, or the shuttle your office runs. Book one morning or hold the same seat every weekday.</span>
+      <span style="display:flex;flex-wrap:wrap;gap:7px">
+        <span style="font-size:11.5px;font-weight:600;color:#4A4644;background:#FFFFFF;border:1px solid #EFE2CA;border-radius:999px;padding:6px 11px">Public routes</span>
+        <span style="font-size:11.5px;font-weight:600;color:#4A4644;background:#FFFFFF;border:1px solid #EFE2CA;border-radius:999px;padding:6px 11px">Corporate</span>
+        <span style="font-size:11.5px;font-weight:600;color:#4A4644;background:#FFFFFF;border:1px solid #EFE2CA;border-radius:999px;padding:6px 11px">Monthly pass</span>
+      </span>
+    </a>
+
+    <a href="RidePermissions.dc.html" style="display:flex;flex-direction:column;gap:11px;padding:16px;border-radius:18px;background:#EEF3FA;border:1.5px solid #EFE2CA;color:#1A1716">
+      <span style="display:flex;align-items:center;gap:12px">
+        <img src="/_blob/cfaea2e88e41cfc071cee1d7926c8cb8" alt="" style="width:54px;height:54px;border-radius:14px;object-fit:cover;flex-shrink:0">
+        <span style="display:flex;flex-direction:column;gap:2px;flex-grow:1">
+          <span style="font-size:18px;font-weight:700;color:#1A1716">Taxi booking</span>
+          <span style="font-size:13px;color:#76726F">Door to door, just for you</span>
+        </span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="2.2" aria-hidden="true"><path d="m10 6 6 6-6 6"></path></svg>
+      </span>
+      <span style="font-size:13.5px;color:#4A4644;line-height:1.5">For the days the route does not fit. Ride now or schedule one, and pay from the same wallet.</span>
+      <span style="display:flex;flex-wrap:wrap;gap:7px">
+        <span style="font-size:11.5px;font-weight:600;color:#4A4644;background:#FFFFFF;border:1px solid #EFE2CA;border-radius:999px;padding:6px 11px">Ride now</span>
+        <span style="font-size:11.5px;font-weight:600;color:#4A4644;background:#FFFFFF;border:1px solid #EFE2CA;border-radius:999px;padding:6px 11px">Schedule</span>
+        <span style="font-size:11.5px;font-weight:600;color:#4A4644;background:#FFFFFF;border:1px solid #EFE2CA;border-radius:999px;padding:6px 11px">Sedan · SUV · Auto</span>
+      </span>
+    </a>
+
+    <div style="margin-top:auto;display:flex;align-items:center;gap:11px;background:#E9F0F9;border-radius:15px;padding:13px 14px">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A5E8C" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="8" r="3.4"></circle><path d="M5 20c1.4-3.4 4-5 7-5s5.6 1.6 7 5"></path></svg>
+      <span style="flex-grow:1;font-size:13px;color:#4A4644;line-height:1.45">Driving with us, or running a fleet?</span>
+      <a href="UserType.dc.html" style="font-size:13px;font-weight:600;color:#1C4E8C">Change</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

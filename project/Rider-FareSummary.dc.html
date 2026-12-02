@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fare summary</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <header style="background:#FFFFFF;color:#1A1716;padding:24px 20px 14px;display:flex;align-items:center;gap:12px">
+    <a href="Rider-SeatSelect.dc.html" aria-label="Back" style="width:40px;height:40px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716;flex-shrink:0"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></a>
+    <h1 style="margin:0;font-size:20px;font-weight:700">Review booking</h1>
+  </header>
+
+  <div style="flex-grow:1;padding:20px;display:flex;flex-direction:column;gap:14px;overflow:hidden">
+
+    <div style="background:#fff;border:1px solid #D5E0EF;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;align-items:center;gap:10px">
+        <span style="font-size:12px;font-weight:800;color:#1C4E8C;background:#E9F0F9;border-radius:7px;padding:5px 9px">R-12</span>
+        <span style="font-size:13px;font-weight:700;color:#1A1716">Mon, 20 Oct · 08:40</span>
+      </div>
+      <div style="display:flex;gap:12px">
+        <div style="display:flex;flex-direction:column;align-items:center;padding-top:4px">
+          <span style="width:10px;height:10px;border-radius:50%;background:#157F3F"></span>
+          <span style="width:2px;flex-grow:1;background:#E8D9DD;min-height:34px"></span>
+          <span style="width:10px;height:10px;border-radius:50%;background:#1C4E8C"></span>
+        </div>
+        <div style="flex-grow:1;display:flex;flex-direction:column;gap:22px">
+          <div>
+            <div style="font-size:14.5px;font-weight:700;color:#1A1716">Kukatpally Y Junction</div>
+            <div style="font-size:12.5px;color:#76726F;margin-top:2px">Board at 08:40</div>
+          </div>
+          <div>
+            <div style="font-size:14.5px;font-weight:700;color:#1A1716">Gachibowli DLF Gate 2</div>
+            <div style="font-size:12.5px;color:#76726F;margin-top:2px">Arrive 09:28</div>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;border-top:1px dashed #D5E0EF;padding-top:12px">
+        <span style="font-size:12.5px;font-weight:700;color:#1A1716;background:#F4F8FC;border-radius:8px;padding:7px 11px">Seat A2</span>
+        <span style="font-size:12.5px;font-weight:700;color:#1A1716;background:#F4F8FC;border-radius:8px;padding:7px 11px">AC seater</span>
+        <span style="font-size:12.5px;font-weight:700;color:#1A1716;background:#F4F8FC;border-radius:8px;padding:7px 11px">TS09 UB 4417</span>
+      </div>
+    </div>
+
+    <div style="background:#fff;border:1px solid #D5E0EF;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:11px">
+      <h2 style="margin:0;font-size:17px;font-weight:700;color:#1A1716">Fare</h2>
+      <div style="display:flex;justify-content:space-between;font-size:14px;color:#1A1716"><span>Base fare</span><span>₹ 78.00</span></div>
+      <div style="display:flex;justify-content:space-between;font-size:14px;color:#1A1716"><span>Convenience fee</span><span>₹ 5.00</span></div>
+      <div style="display:flex;justify-content:space-between;font-size:14px;color:#1A1716"><span>GST</span><span>₹ 2.00</span></div>
+      <div style="display:flex;justify-content:space-between;font-size:14px;color:#157F3F;font-weight:600"><span>Wallet offer</span><span>− ₹ 10.00</span></div>
+      <div style="height:1px;background:#D5E0EF"></div>
+      <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:15px;font-weight:700;color:#1A1716">Total payable</span><span style="font-size:20px;font-weight:700;color:#1C4E8C">₹ 75.00</span></div>
+    </div>
+
+    <div style="background:#fff;border:1px solid #D5E0EF;border-radius:18px;padding:14px 16px;display:flex;align-items:center;gap:12px">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="1.8" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6z"/></svg>
+      <div style="flex-grow:1">
+        <div style="font-size:13.5px;font-weight:700;color:#1A1716">Free cancellation</div>
+        <div style="font-size:12.5px;color:#76726F;margin-top:2px">Up to 60 minutes before departure</div>
+      </div>
+    </div>
+
+    <div style="margin-top:auto;display:flex;align-items:center;gap:14px">
+      <div style="flex-grow:1;display:flex;flex-direction:column;gap:2px">
+        <span style="font-size:12.5px;color:#76726F">Payable now</span>
+        <span style="font-size:22px;font-weight:700;color:#1A1716">₹ 75</span>
+      </div>
+      <a href="Rider-Payment.dc.html" style="display:flex;align-items:center;justify-content:center;height:54px;padding:0 30px;border-radius:15px;background:#1C4E8C;color:#FFFFFF;font-size:15.5px;font-weight:700">Pay now</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

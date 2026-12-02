@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ride receipt</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}
+.ph{width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column;overflow:hidden}
+.sb{height:44px;display:flex;align-items:flex-end;padding:0 20px 2px;font-size:12px;font-weight:600;color:#121212;flex-shrink:0}
+.hd{padding:6px 20px 14px;display:flex;align-items:center;gap:13px;flex-shrink:0}
+.bk{width:42px;height:42px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#121212;flex-shrink:0}
+.h1{font-size:25px;font-weight:700;color:#121212;letter-spacing:-.026em;line-height:1.2}
+.h2{font-size:18px;font-weight:700;color:#121212;letter-spacing:-.018em}
+.bd{flex-grow:1;overflow:hidden;padding:0 20px 20px;display:flex;flex-direction:column;gap:12px}
+.sub{font-size:14px;font-weight:400;color:#6E6A66;line-height:1.55}
+.card{background:#FFFFFF;border:1px solid #D5E0EF;border-radius:16px;padding:15px 16px}
+.cream{background:#EEF3FA;border-radius:16px;padding:15px 16px}
+.row{display:flex;align-items:center;gap:13px}
+.t1{font-size:15px;font-weight:700;color:#121212}
+.t2{font-size:12.5px;font-weight:400;color:#6E6A66}
+.on{border:1.5px solid #1C4E8C;background:#FFFFFF}
+.ic{width:44px;height:44px;border-radius:13px;background:#E9F0F9;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.btn{height:56px;border-radius:14px;background:#1C4E8C;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700;flex-shrink:0}
+.btn2{height:56px;border-radius:14px;background:#FFFFFF;border:1.5px solid #B4CEEC;color:#1C4E8C;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:700;flex-shrink:0}
+.lbl{font-size:12.5px;font-weight:700;color:#5E8FC6;letter-spacing:.09em;flex-shrink:0}
+.ring{width:22px;height:22px;border-radius:50%;border:1.5px solid #DCCCD1;flex-shrink:0}
+.ringOn{width:22px;height:22px;border-radius:50%;border:6.5px solid #1C4E8C;flex-shrink:0}
+.pill{min-height:30px;padding:0 12px;border-radius:999px;display:flex;align-items:center;font-size:12px;font-weight:700;flex-shrink:0}
+.foot{font-size:12px;color:#9A948E;text-align:center;flex-shrink:0}
+.dv{height:1px;background:#E3EAF4;flex-shrink:0}
+.map{flex-shrink:0;position:relative;background:#E9EDE8;overflow:hidden}
+.sheet{flex-grow:1;background:#FFFFFF;border-radius:22px 22px 0 0;margin-top:-22px;position:relative;padding:16px 20px 20px;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.mbk{position:absolute;top:18px;left:18px;width:46px;height:46px;border-radius:50%;background:#FFFFFF;box-shadow:0 2px 10px rgba(18,18,18,.18);display:flex;align-items:center;justify-content:center;color:#121212}
+.act{flex-grow:1;min-height:62px;border:1px solid #D5E0EF;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:11.5px;font-weight:700;color:#121212}
+.tab{flex-grow:1;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:10.5px;font-weight:600;color:#9A948E}
+</style>
+</helmet>
+
+<div class="ph">
+  <div class="sb"><span style="flex-grow:1">10:49</span></div>
+  <div class="hd">
+    <a href="Rider-TaxiArrived.dc.html" aria-label="Back" class="bk" style="background:#FFFFFF;border:1px solid #D5E0EF"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="m14 6-6 6 6 6"></path></svg></a>
+    <span class="h1" style="flex-grow:1">Ride receipt</span>
+    <a href="Rider-Transactions.dc.html" aria-label="Download this receipt" style="flex-shrink:0;color:#1C4E8C"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12"></path><path d="m7.5 11.5 4.5 4.5 4.5-4.5"></path><path d="M5 20h14"></path></svg></a>
+  </div>
+  <div class="dv" style="margin:0 20px"></div>
+  <div class="bd" style="gap:8px;padding-top:8px">
+    <div class="row" style="flex-shrink:0;align-items:flex-start">
+      <svg viewBox="0 0 150 34" role="img" aria-label="EarlyGo" style="height:26px;flex-shrink:0"><text x="0" y="25" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="27" letter-spacing="-1.2"><tspan fill="#1C4E8C">Early</tspan><tspan fill="#2A5FA0">Go</tspan></text><circle cx="139" cy="9" r="3.4" fill="#5E8FC6"></circle></svg>
+      <span style="flex-grow:1"></span>
+      <span style="flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:3px">
+        <span class="t2">16 Oct 2026 · 10:47 AM</span>
+        <span style="font-size:14px;font-weight:700;color:#121212;letter-spacing:.01em">EG-R-884120</span>
+      </span>
+    </div>
+    <div class="card" style="padding:14px 15px;display:flex;flex-direction:column;gap:11px;flex-shrink:0">
+      <div style="display:flex;gap:13px">
+        <span aria-hidden="true" style="flex-shrink:0;width:10px;display:flex;flex-direction:column;align-items:center;padding:5px 0">
+          <span style="width:11px;height:11px;border-radius:50%;background:#1D6340"></span>
+          <span style="width:2px;flex-grow:1;min-height:14px;background:#CBD9EC"></span>
+          <span style="width:11px;height:11px;border-radius:3px;background:#1C4E8C"></span>
+        </span>
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:10px">
+          <span style="display:flex;flex-direction:column;gap:2px">
+            <span style="font-size:15px;font-weight:700;color:#121212">KPHB Y junction, gate 2</span>
+            <span class="t2">Picked up 9:52 AM</span>
+          </span>
+          <span style="display:flex;flex-direction:column;gap:3px">
+            <span style="font-size:15px;font-weight:700;color:#121212">Rajiv Gandhi airport, Terminal 1</span>
+            <span class="t2">Dropped 10:47 AM</span>
+          </span>
+        </span>
+      </div>
+      <div class="dv"></div>
+      <div style="display:flex">
+        <span style="flex-grow:1;display:flex;flex-direction:column;gap:4px;align-items:flex-start"><span class="t2">Distance</span><span style="font-size:16px;font-weight:700;color:#121212">32.4 km</span></span><span style="flex-grow:1;display:flex;flex-direction:column;gap:4px;align-items:center"><span class="t2">Duration</span><span style="font-size:16px;font-weight:700;color:#121212">55 min</span></span><span style="flex-grow:1;display:flex;flex-direction:column;gap:4px;align-items:flex-end"><span class="t2">Service</span><span style="font-size:16px;font-weight:700;color:#121212">Sedan</span></span>
+      </div>
+    </div>
+    <div class="card" style="padding:11px 15px;display:flex;align-items:center;gap:13px;flex-shrink:0">
+      <img src="/_blob/73f7f6ee1729de81c5d4ff8cd652c754" alt="" aria-hidden="true" style="width:44px;height:44px;border-radius:50%;object-fit:cover;flex-shrink:0">
+      <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:3px">
+        <span style="font-size:15px;font-weight:700;color:#121212">Satish M. · 4.9</span>
+        <span class="t2">TS 09 FA 2210 · white Maruti Dzire</span>
+      </span>
+      <img src="/_blob/cfaea2e88e41cfc071cee1d7926c8cb8" alt="" aria-hidden="true" style="width:62px;height:38px;object-fit:contain;flex-shrink:0">
+    </div>
+    <div class="card" style="padding:14px 15px;display:flex;flex-direction:column;gap:9px;flex-shrink:0">
+      <span class="h2" style="font-size:16px">Payment</span>
+      <div style="display:flex;align-items:baseline;gap:12px">
+  <span style="flex-grow:1;min-width:0;font-size:14px;font-weight:400;color:#4A4644">Ride fare</span>
+  <span style="flex-shrink:0;font-size:14px;font-weight:500;color:#121212;font-variant-numeric:tabular-nums">₹ 681.00</span></div>
+      <div style="display:flex;align-items:baseline;gap:12px">
+  <span style="flex-grow:1;min-width:0;font-size:14px;font-weight:600;color:#1D6340">EARLY50 offer</span>
+  <span style="flex-shrink:0;font-size:14px;font-weight:600;color:#1D6340;font-variant-numeric:tabular-nums">− ₹ 50.00</span></div>
+      <div style="display:flex;align-items:baseline;gap:12px">
+  <span style="flex-grow:1;min-width:0;font-size:14px;font-weight:400;color:#4A4644">GST included</span>
+  <span style="flex-shrink:0;font-size:14px;font-weight:500;color:#121212;font-variant-numeric:tabular-nums">₹ 21.00</span></div>
+      <div style="display:flex;align-items:baseline;gap:12px">
+  <span style="flex-grow:1;min-width:0;font-size:14px;font-weight:400;color:#4A4644">Tip to driver</span>
+  <span style="flex-shrink:0;font-size:14px;font-weight:500;color:#121212;font-variant-numeric:tabular-nums">₹ 50.00</span></div>
+      <div class="dv"></div>
+      <div style="display:flex;align-items:baseline;gap:12px">
+        <span style="flex-grow:1;font-size:16px;font-weight:700;color:#121212">Paid from wallet</span>
+        <span style="flex-shrink:0;font-size:21px;font-weight:700;color:#1C4E8C;font-variant-numeric:tabular-nums">₹ 702.00</span>
+      </div>
+      <span class="pill" style="align-self:flex-start;background:#E7F3EC;color:#1D6340;min-height:34px;gap:6px;font-size:12.5px"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"></path></svg>Payment successful</span>
+    </div>
+    <div class="card" style="padding:0 15px;display:flex;flex-direction:column;flex-shrink:0">
+      
+      
+      <a href="Rider-Transactions.dc.html" style="padding:9px 0;display:flex;align-items:center;gap:12px;color:#121212">
+        <span class="ic" style="width:34px;height:34px;border-radius:50%"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="1.9" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2.5"></rect><path d="M9 9h6M9 13h4"></path></svg></span>
+        <span style="flex-grow:1;font-size:15px;font-weight:700">Download GST invoice</span>
+      </a>
+      <div class="dv"></div>
+      <a href="Rider-ReportIssue.dc.html" style="padding:9px 0;display:flex;align-items:center;gap:12px;color:#121212">
+        <span class="ic" style="width:34px;height:34px;border-radius:50%"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 11v5.2"></path><circle cx="12" cy="7.9" r=".9" fill="currentColor" stroke="none"></circle></svg></span>
+        <span style="flex-grow:1;font-size:15px;font-weight:700">Report an issue with this ride</span>
+      </a>
+      <div class="dv"></div>
+      <a href="Rider-SupportChat.dc.html" style="padding:9px 0;display:flex;align-items:center;gap:12px;color:#121212">
+        <span class="ic" style="width:34px;height:34px;border-radius:50%"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#121212" stroke-width="1.9" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2.5"></rect><path d="M9 8V6h6v2"></path></svg></span>
+        <span style="flex-grow:1;font-size:15px;font-weight:700">I left something in the car</span>
+      </a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

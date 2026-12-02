@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Trusted contacts</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <header style="padding:22px 20px 0;display:flex;align-items:center;gap:14px;flex-shrink:0">
+    <a href="SafetySOS.dc.html" aria-label="Back to safety" style="width:40px;height:40px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716;flex-shrink:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m14 6-6 6 6 6"></path></svg></a>
+    <span style="font-size:17px;font-weight:600;color:#1A1716">Trusted contacts</span>
+  </header>
+
+  <div style="flex-grow:1;overflow:hidden;padding:20px 20px 20px;display:flex;flex-direction:column;gap:13px">
+
+    <p style="margin:0;font-size:14px;color:#76726F;line-height:1.5;flex-shrink:0">These people can see where you are during a trip. They get a link, not your login, and it stops working when you arrive.</p>
+
+    <div style="display:flex;flex-direction:column;gap:9px;flex-shrink:0">
+      <div style="display:flex;align-items:center;gap:12px;background:#EEF3FA;border-radius:16px;padding:13px 14px">
+        <span style="width:42px;height:42px;border-radius:50%;background:#1C4E8C;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;flex-shrink:0">A</span>
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+          <span style="font-size:14.5px;font-weight:600;color:#1A1716">Anjali (sister)</span>
+          <span style="font-size:12px;color:#76726F">+91 98765 •••21 · gets a link and a call on SOS</span>
+        </span>
+        <a href="TrustedContacts.dc.html" aria-label="Edit Anjali" style="flex-shrink:0;width:36px;height:36px;border-radius:50%;background:#FFFFFF;display:flex;align-items:center;justify-content:center;color:#1C4E8C"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M5 19h3l9-9-3-3-9 9z"></path><path d="M14 7l3 3"></path></svg></a>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px;background:#EEF3FA;border-radius:16px;padding:13px 14px">
+        <span style="width:42px;height:42px;border-radius:50%;background:#2A5E8C;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;flex-shrink:0">R</span>
+        <span style="flex-grow:1;min-width:0;display:flex;flex-direction:column;gap:2px">
+          <span style="font-size:14.5px;font-weight:600;color:#1A1716">Ravi (flatmate)</span>
+          <span style="font-size:12px;color:#76726F">+91 90000 •••08 · link only</span>
+        </span>
+        <a href="TrustedContacts.dc.html" aria-label="Edit Ravi" style="flex-shrink:0;width:36px;height:36px;border-radius:50%;background:#FFFFFF;display:flex;align-items:center;justify-content:center;color:#1C4E8C"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M5 19h3l9-9-3-3-9 9z"></path><path d="M14 7l3 3"></path></svg></a>
+      </div>
+      <a href="TrustedContacts.dc.html" style="display:flex;align-items:center;gap:12px;border:1.5px dashed #D8C9AC;border-radius:16px;padding:14px;color:#1A1716">
+        <span style="width:42px;height:42px;border-radius:50%;background:#EEF3FA;display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></span>
+        <span style="flex-grow:1;font-size:14.5px;font-weight:600">Add someone else</span>
+      </a>
+    </div>
+
+    <span style="font-size:12px;font-weight:700;letter-spacing:.1em;color:#5E8FC6;flex-shrink:0">SHARE MY TRIP</span>
+
+    <div style="display:flex;flex-direction:column;gap:9px;flex-shrink:0">
+      <sc-for list="{{rules}}" as="r">
+        <button type="button" onClick="{{r.pick}}" aria-pressed="{{r.pressed}}" style="{{r.card}}">
+          <span style="display:flex;align-items:center;gap:12px;width:100%">
+            <span style="flex-grow:1;text-align:left;display:flex;flex-direction:column;gap:3px">
+              <span style="font-size:14.5px;font-weight:600;color:#1A1716">{{r.label}}</span>
+              <span style="font-size:12.5px;color:#76726F">{{r.detail}}</span>
+            </span>
+            <span style="{{r.radio}}"><span style="{{r.dot}}"></span></span>
+          </span>
+        </button>
+      </sc-for>
+    </div>
+
+    <div style="margin-top:auto;display:flex;flex-direction:column;gap:11px;flex-shrink:0">
+      <div style="background:#E8F0F7;border-radius:16px;padding:13px 14px;display:flex;gap:11px">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#2A5E8C" stroke-width="1.9" style="flex-shrink:0;margin-top:1px" aria-hidden="true"><path d="M12 3.5 5 6.5v5c0 4.2 2.9 7.6 7 9 4.1-1.4 7-4.8 7-9v-5z"></path></svg>
+        <span style="font-size:13px;color:#1F4E77;line-height:1.55">Holding the SOS button alerts EarlyGo safety, shares your location with these contacts and can call 112 for you.</span>
+      </div>
+      <a href="SafetySOS.dc.html" style="display:flex;align-items:center;justify-content:center;height:54px;border-radius:15px;background:#1C4E8C;color:#FFFFFF;font-size:16px;font-weight:600">Save and go back</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { picked: 'night' };
+  }
+  renderVals() {
+    var self = this;
+    var data = [
+      { id: 'always', label: 'Every trip', detail: 'Shuttle, taxi and office cab' },
+      { id: 'night', label: 'After dark only', detail: 'Trips starting between 20:00 and 06:00' },
+      { id: 'manual', label: 'Only when I tap share', detail: 'Nothing goes out on its own' }
+    ];
+    var rules = data.map(function (r) {
+      var on = r.id === self.state.picked;
+      return {
+        label: r.label, detail: r.detail,
+        pressed: on ? 'true' : 'false',
+        card: 'font:inherit;width:100%;display:flex;padding:14px;border-radius:16px;cursor:pointer;min-height:64px;'
+          + (on ? 'background:#FFFFFF;border:2px solid #1C4E8C' : 'background:#EEF3FA;border:2px solid #EEF3FA'),
+        radio: 'width:24px;height:24px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;align-self:center;'
+          + (on ? 'background:#1C4E8C;border:0' : 'background:#FFFFFF;border:2px solid #A9C2E0'),
+        dot: on ? 'width:8px;height:8px;border-radius:50%;background:#FFFFFF' : 'display:none',
+        pick: function () { self.setState({ picked: r.id }); }
+      };
+    });
+    return { rules: rules };
+  }
+}
+</script>
+</body>
+</html>

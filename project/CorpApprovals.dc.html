@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Approval status</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@1,800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+*{box-sizing:border-box}
+a{color:#1C4E8C;text-decoration:none}a:hover{color:#1C4E8C}
+</style>
+</helmet>
+<div style="width:390px;height:844px;background:#FFFFFF;display:flex;flex-direction:column">
+
+  <header style="padding:24px 20px 14px;display:flex;align-items:center;gap:12px">
+    <a href="CorpHome.dc.html" aria-label="Back" style="width:40px;height:40px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716;flex-shrink:0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m14 6-6 6 6 6"></path></svg></a>
+    <h1 style="margin:0;flex-grow:1;font-size:22px;font-weight:700;color:#1A1716">Approval status</h1>
+  </header>
+
+  <div style="padding:0 16px 10px;display:flex;gap:8px">
+    <span style="font-size:12.5px;font-weight:600;color:#FFFFFF;background:#1C4E8C;border-radius:999px;padding:9px 15px">Pending</span>
+    <span style="font-size:12.5px;font-weight:500;color:#76726F;border:1px solid #D5E0EF;border-radius:999px;padding:9px 15px">Approved</span>
+    <span style="font-size:12.5px;font-weight:500;color:#76726F;border:1px solid #D5E0EF;border-radius:999px;padding:9px 15px">Rejected</span>
+  </div>
+
+  <div style="flex-grow:1;padding:0 20px;display:flex;flex-direction:column;gap:12px;overflow:hidden">
+
+    <div style="background:#FFFFFF;border:1px solid #D5E0EF;border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:12px;box-shadow:0 2px 10px rgba(116,21,39,.05)">
+      <div style="display:flex;align-items:center;gap:10px">
+        <span style="font-size:11px;font-weight:700;letter-spacing:.07em;color:#C77A14;background:#FDF0E3;border-radius:6px;padding:5px 9px">AWAITING MANAGER</span>
+        <span style="margin-left:auto;font-size:11.5px;color:#76726F">Raised 2 hours ago</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:15.5px;font-weight:700;color:#1A1716">Late night drop · Wed 22 Oct</span>
+        <span style="font-size:12px;color:#76726F">Campus gate 2 → KPHB Colony · 10:30 PM</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;background:#F4F8FC;border-radius:13px;padding:11px 12px">
+        <span style="width:34px;height:34px;border-radius:50%;background:#E9F0F9;display:flex;align-items:center;justify-content:center;color:#1A1716"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="3.2"></circle><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"></path></svg></span>
+        <span style="flex-grow:1;display:flex;flex-direction:column;gap:2px"><span style="font-size:12.5px;font-weight:600;color:#1A1716">Srikanth Rao</span><span style="font-size:11px;color:#76726F">Engineering manager</span></span>
+        <a href="#remind" style="font-size:11.5px;font-weight:600;color:#1C4E8C;background:#FFFFFF;border:1px solid #D5E0EF;border-radius:9px;padding:9px 11px">Remind</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <span style="width:13px;height:13px;border-radius:50%;background:#157F3F"></span>
+        <span style="flex-grow:1;height:2px;background:#C77A14"></span>
+        <span style="width:13px;height:13px;border-radius:50%;border:3px solid #C77A14;background:#FFFFFF"></span>
+        <span style="flex-grow:1;height:2px;background:#CBD9EC"></span>
+        <span style="width:13px;height:13px;border-radius:50%;border:3px solid #CBD9EC;background:#FFFFFF"></span>
+      </div>
+      <div style="display:flex"><span style="flex-grow:1;font-size:10.5px;color:#76726F">Requested</span><span style="flex-grow:1;text-align:center;font-size:10.5px;color:#C77A14;font-weight:600">Manager review</span><span style="font-size:10.5px;color:#76726F">Transport desk</span></div>
+    </div>
+
+    <div style="background:#FFFFFF;border:1px solid #D5E0EF;border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:11px">
+      <div style="display:flex;align-items:center;gap:10px">
+        <span style="font-size:11px;font-weight:700;letter-spacing:.07em;color:#2A5E8C;background:#E8F0F7;border-radius:6px;padding:5px 9px">TRANSPORT DESK</span>
+        <span style="margin-left:auto;font-size:11.5px;color:#76726F">Raised yesterday</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <span style="font-size:15.5px;font-weight:700;color:#1A1716">Change pickup point</span>
+        <span style="font-size:12px;color:#76726F">KPHB Colony → Hafeezpet X road · from 1 Nov</span>
+      </div>
+      <p style="margin:0;font-size:11.5px;color:#76726F;line-height:1.5">Zone change needs a seat on route C-07. The desk confirms within one working day.</p>
+    </div>
+
+    <h2 style="margin:4px 0 0;font-size:15.5px;font-weight:700;color:#1A1716">Recently decided</h2>
+
+    <div style="background:#FFFFFF;border:1px solid #D5E0EF;border-radius:18px;padding:13px;display:flex;align-items:center;gap:12px">
+      <span style="width:38px;height:38px;border-radius:50%;background:#E7F5EC;display:flex;align-items:center;justify-content:center;color:#157F3F"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 5 5 9-10"></path></svg></span>
+      <span style="flex-grow:1;display:flex;flex-direction:column;gap:3px"><span style="font-size:13.5px;font-weight:600;color:#1A1716">Weekend cab · Sat 18 Oct</span><span style="font-size:11.5px;color:#76726F">Approved by Srikanth Rao</span></span>
+      <span style="font-size:11px;font-weight:600;color:#157F3F;background:#E7F5EC;border-radius:6px;padding:5px 9px">Approved</span>
+    </div>
+
+    <div style="background:#FFFFFF;border:1px solid #D5E0EF;border-radius:18px;padding:13px;display:flex;align-items:center;gap:12px">
+      <span style="width:38px;height:38px;border-radius:50%;background:#FDECEC;display:flex;align-items:center;justify-content:center;color:#C62828"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m8 8 8 8M16 8l-8 8"></path></svg></span>
+      <span style="flex-grow:1;display:flex;flex-direction:column;gap:3px"><span style="font-size:13.5px;font-weight:600;color:#1A1716">Guest seat request</span><span style="font-size:11.5px;color:#76726F">Declined · policy allows employees only</span></span>
+      <span style="font-size:11px;font-weight:600;color:#C62828;background:#FDECEC;border-radius:6px;padding:5px 9px">Declined</span>
+    </div>
+
+    <div style="margin-top:auto;margin-bottom:14px;background:#EEF3FA;border-radius:18px;padding:12px 14px;display:flex;align-items:center;gap:10px">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C4E8C" stroke-width="1.9" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8h.01M11 12h1v4h1"></path></svg>
+      <span style="flex-grow:1;font-size:11.5px;color:#4A4644;line-height:1.45">Requests not decided in 24 hours escalate to the transport manager automatically.</span>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
